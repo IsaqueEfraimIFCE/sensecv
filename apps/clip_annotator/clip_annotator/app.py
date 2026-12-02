@@ -29,6 +29,7 @@ MAX_TOKEN_LEN = 256
 LOGIN_MAX_FAILURES = 5
 LOGIN_WINDOW_SEC = 60
 VIDEO_MAX_AGE = 60 * 60 * 24
+PREFETCH_MAX = 10  # clips warmed ahead of the one being watched
 STATIC_DIR = Path(__file__).parent / "static"
 CSP = (
     "default-src 'self'; script-src 'self' 'unsafe-inline'; "
@@ -91,6 +92,7 @@ def create_app(
     failure_window_sec: float = LOGIN_WINDOW_SEC,
     auto_cuts: Optional[dict] = None,
     deviations: Optional[dict] = None,
+    prefetcher=None,
 ) -> Flask:
     """``tokens`` maps secret token -> annotator id. ``video_source.path(ref)``
     returns a local file for a clip's ``video_ref``. Set ``secure_cookies=True``
@@ -101,7 +103,9 @@ def create_app(
     ``auto_cuts`` maps clip id -> the original dataset's automatic cut
     (``auto_cuts.load()``); each clip carries it as ``auto`` (or None).
     ``deviations`` maps clip id -> the deviation side its Coleta sheet records
-    (``manifest.load()``); each clip carries it as ``manifest_side`` (or None)."""
+    (``manifest.load()``); each clip carries it as ``manifest_side`` (or None).
+    ``prefetcher`` (``videos.Prefetcher``) warms the video cache for the clips
+    the browser expects to open next (``POST /api/prefetch``); None disables it."""
     app = Flask(__name__, static_folder=None)
     app.config["MAX_CONTENT_LENGTH"] = MAX_BODY_BYTES
     app.extensions["event_store"] = store  # lets the entry point flush on shutdown
@@ -292,6 +296,22 @@ def create_app(
                 log.exception("could not save %s / %s", who, clip.clip_id)
                 raise StorageUnavailable from exc
         return jsonify(clip_payload(clip, doc))
+
+    @app.post("/api/prefetch")
+    def prefetch():
+        """Warm the server's video cache for the next clips (at most 10)."""
+        if current_annotator() is None:
+            return error(401, NOT_SIGNED_IN)
+        body = request.get_json(silent=True)
+        ids = body.get("clip_ids") if isinstance(body, dict) else None
+        if not isinstance(ids, list):
+            return error(400, "clip_ids deve ser uma lista.")
+        clips = [find_clip(i) for i in ids[:PREFETCH_MAX] if is_safe_id(i)]
+        refs = [c.video_ref for c in clips if c is not None]
+        if prefetcher is None:
+            return jsonify({"queued": 0}), 202
+        prefetcher.submit(refs)
+        return jsonify({"queued": len(refs)}), 202
 
     @app.get("/video/<clip_id>")
     def video(clip_id):

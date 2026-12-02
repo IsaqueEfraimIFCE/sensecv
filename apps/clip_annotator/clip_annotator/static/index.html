@@ -404,6 +404,14 @@ function eventName(e) {
   return e.kind === "desvio" ? `Desvio à ${SIDE_NAMES[e.side]}` : KIND_NAMES[e.kind];
 }
 function emptyDraft() { return { start_s: null, end_s: null, kind: null, side: null, obstacle: null }; }
+/** Rascunho inicial de um clipe ainda sem anotação: o corte automático, quando houver.
+ *  Sem corte de desvio, mas com desvio na planilha da coleta, o tipo (desvio) e a
+ *  direção já vêm marcados; início (I) e fim (O) ficam para o anotador. */
+function draftFor(clip) {
+  const side = clip.manifest_side;
+  if (!side || (clip.auto && clip.auto.kind === "desvio")) return draftFromAuto(clip.auto);
+  return { ...emptyDraft(), kind: "desvio", side, obstacle: OPPOSITE_SIDE[side] };
+}
 function autoName(cut) {
   return cut.kind === "desvio" ? `Desvio à ${SIDE_NAMES[cut.side]}` : AUTO_KIND_NAMES[cut.kind];
 }
@@ -542,7 +550,7 @@ async function loadClip(clipId) {
   state.ann = { ...clip.annotation, events: clip.annotation.events.map((e) => ({ ...e })) };
   // Clipe ainda sem nada anotado: o corte automático da coleta é o ponto de partida.
   const fresh = !state.ann.done && !state.ann.verdict && !state.ann.events.length;
-  state.draft = fresh ? draftFromAuto(clip.auto) : emptyDraft();
+  state.draft = fresh ? draftFor(clip) : emptyDraft();
   state.editing = null;
   $("clip-badge").textContent = `${clip.location} / ${clip.recording}`;
   const idx = state.clips.findIndex((c) => c.clip_id === clipId);
@@ -559,6 +567,53 @@ async function loadClip(clipId) {
   setSaveState("");
   show("annot");
   renderAll();
+  prefetchAhead(clipId);
+}
+// ── pré-carregamento ───────────────────────────
+// Enquanto um clipe está aberto, os PREFETCH_AHEAD seguintes da lista são
+// pré-carregados: o servidor já busca os vídeos no Drive (/api/prefetch) e o
+// navegador os baixa para o cache, um por vez, depois que o clipe atual já pode
+// tocar. Abrir outro clipe cancela o que estiver em andamento.
+const PREFETCH_AHEAD = 10;
+const PREFETCH_START_MS = 4000;  // no máximo isso esperando o clipe atual
+const browserCached = new Set();
+let prefetchRun = null;
+function upcomingClips(clipId) {
+  const idx = state.clips.findIndex((c) => c.clip_id === clipId);
+  return idx < 0 ? [] : state.clips.slice(idx + 1, idx + 1 + PREFETCH_AHEAD);
+}
+function currentVideoReady(signal) {
+  return new Promise((resolve) => {
+    if (video.readyState >= 4) { resolve(); return; }
+    const done = () => { clearTimeout(timer); video.removeEventListener("canplaythrough", done); resolve(); };
+    const timer = setTimeout(done, PREFETCH_START_MS);
+    video.addEventListener("canplaythrough", done);
+    signal.addEventListener("abort", done);
+  });
+}
+async function warmInBrowser(clipId, signal) {
+  const response = await fetch("/video/" + encodeURIComponent(clipId), { signal, priority: "low" });
+  if (!response.ok || !response.body) return;
+  const reader = response.body.getReader();  // lê e descarta: o cache HTTP guarda o vídeo
+  while (!(await reader.read()).done) { /* nada */ }
+  browserCached.add(clipId);
+}
+async function prefetchAhead(clipId) {
+  if (prefetchRun) prefetchRun.abort();
+  const run = prefetchRun = new AbortController();
+  const next = upcomingClips(clipId).map((c) => c.clip_id);
+  if (!next.length) return;
+  try {
+    await fetch("/api/prefetch", { method: "POST", signal: run.signal,
+      headers: { "Content-Type": "application/json" }, body: JSON.stringify({ clip_ids: next }) });
+    await currentVideoReady(run.signal);
+    for (const id of next) {
+      if (run.signal.aborted) return;
+      if (!browserCached.has(id)) await warmInBrowser(id, run.signal);
+    }
+  } catch (error) {
+    /* pré-carregar é só um atalho: falhas (ou o cancelamento) não atrapalham a anotação */
+  }
 }
 
 function setVideoMessage(text) {

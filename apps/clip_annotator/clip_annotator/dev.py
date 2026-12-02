@@ -18,7 +18,7 @@ from .app import create_app
 from .index_db import IndexDb
 from .publish import build_local_index
 from .store import LocalDirStore
-from .videos import LocalVideoSource
+from .videos import LocalVideoSource, Prefetcher
 from .wsgi import parse_tokens
 
 TOKENS_NAME = "dev_tokens.json"
@@ -43,7 +43,7 @@ def make_dev_app(dataset, data, annotators=("dev",)):
     tokens = _tokens(data, annotators)
     app = create_app(index=index, store=LocalDirStore(data / "annotations"), tokens=tokens,
                      video_source=LocalVideoSource(dataset), auto_cuts=auto_cuts.load(),
-                     deviations=manifest.load())
+                     deviations=manifest.load(), prefetcher=Prefetcher(LocalVideoSource(dataset)))
     return app, tokens, index
 
 
