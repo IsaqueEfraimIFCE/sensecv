@@ -2174,7 +2174,7 @@
  "SenseCV-06-21-2026-BECE__45": {
   "kind": "livre",
   "side": null,
-  "start_s": 7.497,
+  "start_s": 0.0,
   "end_s": 8.367
  },
  "SenseCV-06-22-2026-UFC__01": {
@@ -3066,34 +3066,34 @@
   "end_s": 10.243
  },
  "SenseCV-07-06-2026-UFC__21": {
-  "kind": "livre",
-  "side": null,
-  "start_s": 4.063,
-  "end_s": 5.067
+  "kind": "desvio",
+  "side": "esquerda",
+  "start_s": 4.4,
+  "end_s": 5.4
  },
  "SenseCV-07-06-2026-UFC__22": {
-  "kind": "livre",
-  "side": null,
-  "start_s": 4.212,
-  "end_s": 5.22
+  "kind": "desvio",
+  "side": "esquerda",
+  "start_s": 4.367,
+  "end_s": 5.367
  },
  "SenseCV-07-06-2026-UFC__23": {
-  "kind": "parada",
-  "side": null,
-  "start_s": 4.367,
-  "end_s": 5.351
+  "kind": "desvio",
+  "side": "direita",
+  "start_s": 2.675,
+  "end_s": 3.675
  },
  "SenseCV-07-06-2026-UFC__24": {
-  "kind": "livre",
-  "side": null,
-  "start_s": 3.992,
-  "end_s": 5.094
+  "kind": "desvio",
+  "side": "direita",
+  "start_s": 4.2,
+  "end_s": 5.2
  },
  "SenseCV-07-06-2026-UFC__25": {
-  "kind": "parada",
-  "side": null,
-  "start_s": 4.359,
-  "end_s": 5.364
+  "kind": "desvio",
+  "side": "esquerda",
+  "start_s": 3.442,
+  "end_s": 4.442
  },
  "SenseCV-07-06-2026-UFC__26": {
   "kind": "desvio",
@@ -3102,34 +3102,34 @@
   "end_s": 6.192
  },
  "SenseCV-07-06-2026-UFC__27": {
-  "kind": "livre",
-  "side": null,
-  "start_s": 4.688,
-  "end_s": 5.655
+  "kind": "desvio",
+  "side": "direita",
+  "start_s": 4.633,
+  "end_s": 5.633
  },
  "SenseCV-07-06-2026-UFC__28": {
-  "kind": "parada",
-  "side": null,
-  "start_s": 4.415,
-  "end_s": 5.507
+  "kind": "desvio",
+  "side": "esquerda",
+  "start_s": 4.375,
+  "end_s": 5.375
  },
  "SenseCV-07-06-2026-UFC__29": {
-  "kind": "livre",
-  "side": null,
-  "start_s": 4.313,
-  "end_s": 5.612
+  "kind": "desvio",
+  "side": "esquerda",
+  "start_s": 3.575,
+  "end_s": 4.575
  },
  "SenseCV-07-06-2026-UFC__30": {
-  "kind": "livre",
-  "side": null,
-  "start_s": 4.224,
-  "end_s": 5.221
+  "kind": "desvio",
+  "side": "direita",
+  "start_s": 4.5,
+  "end_s": 5.5
  },
  "SenseCV-07-06-2026-UFC__31": {
-  "kind": "livre",
-  "side": null,
-  "start_s": 4.005,
-  "end_s": 4.971
+  "kind": "desvio",
+  "side": "direita",
+  "start_s": 4.3,
+  "end_s": 5.3
  },
  "SenseCV-07-07-2026-UFC__01": {
   "kind": "livre",
@@ -3370,5 +3370,2903 @@
   "side": null,
   "start_s": 8.533,
   "end_s": 9.533
+ },
+ "SenseCV-07-24-2026-UFC__01": {
+  "kind": "desvio",
+  "side": "esquerda",
+  "start_s": 3.367,
+  "end_s": 4.367
+ },
+ "SenseCV-07-24-2026-UFC__02": {
+  "kind": "desvio",
+  "side": "esquerda",
+  "start_s": 3.9,
+  "end_s": 4.9
+ },
+ "SenseCV-07-24-2026-UFC__03": {
+  "kind": "desvio",
+  "side": "esquerda",
+  "start_s": 3.767,
+  "end_s": 4.767
+ },
+ "SenseCV-07-24-2026-UFC__04": {
+  "kind": "desvio",
+  "side": "esquerda",
+  "start_s": 3.8,
+  "end_s": 4.8
+ },
+ "SenseCV-07-24-2026-UFC__05": {
+  "kind": "desvio",
+  "side": "esquerda",
+  "start_s": 4.4,
+  "end_s": 5.4
+ },
+ "SenseCV-07-24-2026-UFC__06": {
+  "kind": "desvio",
+  "side": "esquerda",
+  "start_s": 4.467,
+  "end_s": 5.467
+ },
+ "SenseCV-07-24-2026-UFC__07": {
+  "kind": "desvio",
+  "side": "esquerda",
+  "start_s": 4.0,
+  "end_s": 5.0
+ },
+ "SenseCV-07-24-2026-UFC__08": {
+  "kind": "desvio",
+  "side": "esquerda",
+  "start_s": 4.733,
+  "end_s": 5.733
+ },
+ "SenseCV-07-24-2026-UFC__09": {
+  "kind": "desvio",
+  "side": "esquerda",
+  "start_s": 4.667,
+  "end_s": 5.667
+ },
+ "SenseCV-07-24-2026-UFC__10": {
+  "kind": "desvio",
+  "side": "esquerda",
+  "start_s": 4.3,
+  "end_s": 5.3
+ },
+ "SenseCV-07-24-2026-UFC__11": {
+  "kind": "desvio",
+  "side": "direita",
+  "start_s": 4.633,
+  "end_s": 5.633
+ },
+ "SenseCV-07-24-2026-UFC__12": {
+  "kind": "desvio",
+  "side": "direita",
+  "start_s": 4.267,
+  "end_s": 5.267
+ },
+ "SenseCV-07-24-2026-UFC__13": {
+  "kind": "desvio",
+  "side": "direita",
+  "start_s": 4.467,
+  "end_s": 5.467
+ },
+ "SenseCV-07-24-2026-UFC__14": {
+  "kind": "desvio",
+  "side": "direita",
+  "start_s": 2.567,
+  "end_s": 3.567
+ },
+ "SenseCV-07-24-2026-UFC__15": {
+  "kind": "desvio",
+  "side": "direita",
+  "start_s": 4.5,
+  "end_s": 5.5
+ },
+ "SenseCV-07-24-2026-UFC__16": {
+  "kind": "desvio",
+  "side": "direita",
+  "start_s": 2.333,
+  "end_s": 3.333
+ },
+ "SenseCV-07-24-2026-UFC__17": {
+  "kind": "desvio",
+  "side": "direita",
+  "start_s": 4.6,
+  "end_s": 5.6
+ },
+ "SenseCV-07-24-2026-UFC__18": {
+  "kind": "desvio",
+  "side": "direita",
+  "start_s": 4.6,
+  "end_s": 5.6
+ },
+ "SenseCV-07-24-2026-UFC__19": {
+  "kind": "desvio",
+  "side": "direita",
+  "start_s": 4.233,
+  "end_s": 5.233
+ },
+ "SenseCV-07-24-2026-UFC__20": {
+  "kind": "desvio",
+  "side": "direita",
+  "start_s": 4.133,
+  "end_s": 5.133
+ },
+ "SenseCV-07-24-2026-UFC__21": {
+  "kind": "desvio",
+  "side": "direita",
+  "start_s": 3.192,
+  "end_s": 4.192
+ },
+ "SenseCV-07-24-2026-UFC__22": {
+  "kind": "desvio",
+  "side": "direita",
+  "start_s": 4.225,
+  "end_s": 5.225
+ },
+ "SenseCV-07-24-2026-UFC__23": {
+  "kind": "desvio",
+  "side": "direita",
+  "start_s": 3.525,
+  "end_s": 4.525
+ },
+ "SenseCV-07-24-2026-UFC__24": {
+  "kind": "desvio",
+  "side": "direita",
+  "start_s": 3.758,
+  "end_s": 4.758
+ },
+ "SenseCV-07-24-2026-UFC__25": {
+  "kind": "desvio",
+  "side": "direita",
+  "start_s": 2.067,
+  "end_s": 3.067
+ },
+ "SenseCV-07-24-2026-UFC__26": {
+  "kind": "desvio",
+  "side": "esquerda",
+  "start_s": 3.658,
+  "end_s": 4.658
+ },
+ "SenseCV-07-24-2026-UFC__27": {
+  "kind": "desvio",
+  "side": "esquerda",
+  "start_s": 3.859,
+  "end_s": 4.859
+ },
+ "SenseCV-07-24-2026-UFC__28": {
+  "kind": "desvio",
+  "side": "esquerda",
+  "start_s": 3.958,
+  "end_s": 4.958
+ },
+ "SenseCV-07-24-2026-UFC__29": {
+  "kind": "desvio",
+  "side": "esquerda",
+  "start_s": 3.892,
+  "end_s": 4.892
+ },
+ "SenseCV-07-24-2026-UFC__30": {
+  "kind": "desvio",
+  "side": "esquerda",
+  "start_s": 6.2,
+  "end_s": 7.2
+ },
+ "SenseCV-08-17-2026-UFC-PICI__01": {
+  "kind": "parada",
+  "side": null,
+  "start_s": 4.267,
+  "end_s": 5.267
+ },
+ "SenseCV-08-17-2026-UFC-PICI__02": {
+  "kind": "livre",
+  "side": null,
+  "start_s": 0.0,
+  "end_s": 7.75
+ },
+ "SenseCV-08-17-2026-UFC-PICI__03": {
+  "kind": "livre",
+  "side": null,
+  "start_s": 0.0,
+  "end_s": 7.592
+ },
+ "SenseCV-08-17-2026-UFC-PICI__04": {
+  "kind": "livre",
+  "side": null,
+  "start_s": 0.0,
+  "end_s": 6.94
+ },
+ "SenseCV-08-17-2026-UFC-PICI__05": {
+  "kind": "livre",
+  "side": null,
+  "start_s": 0.0,
+  "end_s": 6.633
+ },
+ "SenseCV-08-17-2026-UFC-PICI__06": {
+  "kind": "livre",
+  "side": null,
+  "start_s": 0.0,
+  "end_s": 6.481
+ },
+ "SenseCV-08-17-2026-UFC-PICI__07": {
+  "kind": "livre",
+  "side": null,
+  "start_s": 0.0,
+  "end_s": 6.42
+ },
+ "SenseCV-08-17-2026-UFC-PICI__08": {
+  "kind": "livre",
+  "side": null,
+  "start_s": 0.0,
+  "end_s": 7.397
+ },
+ "SenseCV-08-17-2026-UFC-PICI__09": {
+  "kind": "livre",
+  "side": null,
+  "start_s": 0.0,
+  "end_s": 6.793
+ },
+ "SenseCV-08-17-2026-UFC-PICI__10": {
+  "kind": "livre",
+  "side": null,
+  "start_s": 0.0,
+  "end_s": 26.363
+ },
+ "SenseCV-08-17-2026-UFC-PICI__11": {
+  "kind": "livre",
+  "side": null,
+  "start_s": 0.0,
+  "end_s": 4.911
+ },
+ "SenseCV-08-17-2026-UFC-PICI__12": {
+  "kind": "livre",
+  "side": null,
+  "start_s": 0.0,
+  "end_s": 4.339
+ },
+ "SenseCV-08-17-2026-UFC-PICI__13": {
+  "kind": "livre",
+  "side": null,
+  "start_s": 0.0,
+  "end_s": 5.908
+ },
+ "SenseCV-08-17-2026-UFC-PICI__14": {
+  "kind": "livre",
+  "side": null,
+  "start_s": 0.0,
+  "end_s": 6.977
+ },
+ "SenseCV-08-17-2026-UFC-PICI__15": {
+  "kind": "livre",
+  "side": null,
+  "start_s": 0.0,
+  "end_s": 5.919
+ },
+ "SenseCV-08-17-2026-UFC-PICI__16": {
+  "kind": "livre",
+  "side": null,
+  "start_s": 0.0,
+  "end_s": 12.902
+ },
+ "SenseCV-08-17-2026-UFC-PICI__17": {
+  "kind": "livre",
+  "side": null,
+  "start_s": 0.0,
+  "end_s": 12.529
+ },
+ "SenseCV-08-17-2026-UFC-PICI__18": {
+  "kind": "livre",
+  "side": null,
+  "start_s": 0.0,
+  "end_s": 13.411
+ },
+ "SenseCV-08-17-2026-UFC-PICI__19": {
+  "kind": "livre",
+  "side": null,
+  "start_s": 0.0,
+  "end_s": 12.085
+ },
+ "SenseCV-08-17-2026-UFC-PICI__20": {
+  "kind": "livre",
+  "side": null,
+  "start_s": 0.0,
+  "end_s": 13.041
+ },
+ "SenseCV-08-17-2026-UFC-PICI__21": {
+  "kind": "livre",
+  "side": null,
+  "start_s": 0.0,
+  "end_s": 12.084
+ },
+ "SenseCV-08-17-2026-UFC-PICI__22": {
+  "kind": "livre",
+  "side": null,
+  "start_s": 0.0,
+  "end_s": 11.625
+ },
+ "SenseCV-08-17-2026-UFC-PICI__23": {
+  "kind": "livre",
+  "side": null,
+  "start_s": 0.0,
+  "end_s": 12.132
+ },
+ "SenseCV-08-17-2026-UFC-PICI__24": {
+  "kind": "livre",
+  "side": null,
+  "start_s": 0.0,
+  "end_s": 13.446
+ },
+ "SenseCV-08-17-2026-UFC-PICI__25": {
+  "kind": "livre",
+  "side": null,
+  "start_s": 0.0,
+  "end_s": 5.733
+ },
+ "SenseCV-08-17-2026-UFC-PICI__26": {
+  "kind": "livre",
+  "side": null,
+  "start_s": 0.0,
+  "end_s": 7.757
+ },
+ "SenseCV-08-17-2026-UFC-PICI__27": {
+  "kind": "parada",
+  "side": null,
+  "start_s": 6.951,
+  "end_s": 7.951
+ },
+ "SenseCV-08-17-2026-UFC-PICI__28": {
+  "kind": "parada",
+  "side": null,
+  "start_s": 5.333,
+  "end_s": 6.333
+ },
+ "SenseCV-08-17-2026-UFC-PICI__29": {
+  "kind": "parada",
+  "side": null,
+  "start_s": 7.441,
+  "end_s": 8.441
+ },
+ "SenseCV-08-17-2026-UFC-PICI__30": {
+  "kind": "parada",
+  "side": null,
+  "start_s": 5.144,
+  "end_s": 6.144
+ },
+ "SenseCV-08-17-2026-UFC-PICI__31": {
+  "kind": "parada",
+  "side": null,
+  "start_s": 5.867,
+  "end_s": 6.867
+ },
+ "SenseCV-08-17-2026-UFC-PICI__32": {
+  "kind": "parada",
+  "side": null,
+  "start_s": 5.136,
+  "end_s": 6.136
+ },
+ "SenseCV-08-17-2026-UFC-PICI__33": {
+  "kind": "parada",
+  "side": null,
+  "start_s": 3.733,
+  "end_s": 4.733
+ },
+ "SenseCV-08-17-2026-UFC-PICI__34": {
+  "kind": "parada",
+  "side": null,
+  "start_s": 4.8,
+  "end_s": 5.8
+ },
+ "SenseCV-08-17-2026-UFC-PICI__35": {
+  "kind": "parada",
+  "side": null,
+  "start_s": 4.444,
+  "end_s": 5.444
+ },
+ "SenseCV-08-17-2026-UFC-PICI__36": {
+  "kind": "parada",
+  "side": null,
+  "start_s": 8.148,
+  "end_s": 9.148
+ },
+ "SenseCV-08-17-2026-UFC-PICI__37": {
+  "kind": "parada",
+  "side": null,
+  "start_s": 4.8,
+  "end_s": 5.8
+ },
+ "SenseCV-08-17-2026-UFC-PICI__38": {
+  "kind": "parada",
+  "side": null,
+  "start_s": 5.333,
+  "end_s": 6.333
+ },
+ "SenseCV-08-17-2026-UFC-PICI__39": {
+  "kind": "parada",
+  "side": null,
+  "start_s": 4.8,
+  "end_s": 5.8
+ },
+ "SenseCV-08-17-2026-UFC-PICI__40": {
+  "kind": "parada",
+  "side": null,
+  "start_s": 4.8,
+  "end_s": 5.8
+ },
+ "SenseCV-08-17-2026-UFC-PICI__41": {
+  "kind": "parada",
+  "side": null,
+  "start_s": 6.534,
+  "end_s": 7.534
+ },
+ "SenseCV-08-17-2026-UFC-PICI__42": {
+  "kind": "parada",
+  "side": null,
+  "start_s": 4.8,
+  "end_s": 5.8
+ },
+ "SenseCV-08-17-2026-UFC-PICI__43": {
+  "kind": "parada",
+  "side": null,
+  "start_s": 7.569,
+  "end_s": 8.569
+ },
+ "SenseCV-08-17-2026-UFC-PICI__44": {
+  "kind": "parada",
+  "side": null,
+  "start_s": 4.533,
+  "end_s": 5.533
+ },
+ "SenseCV-08-17-2026-UFC-PICI__45": {
+  "kind": "parada",
+  "side": null,
+  "start_s": 5.367,
+  "end_s": 6.367
+ },
+ "SenseCV-08-17-2026-UFC-PICI__46": {
+  "kind": "parada",
+  "side": null,
+  "start_s": 4.533,
+  "end_s": 5.533
+ },
+ "SenseCV-08-17-2026-UFC-PICI__47": {
+  "kind": "parada",
+  "side": null,
+  "start_s": 7.467,
+  "end_s": 8.467
+ },
+ "SenseCV-08-17-2026-UFC-PICI__48": {
+  "kind": "parada",
+  "side": null,
+  "start_s": 8.035,
+  "end_s": 9.035
+ },
+ "SenseCV-08-17-2026-UFC-PICI__49": {
+  "kind": "parada",
+  "side": null,
+  "start_s": 5.6,
+  "end_s": 6.6
+ },
+ "SenseCV-08-17-2026-UFC-PICI__50": {
+  "kind": "parada",
+  "side": null,
+  "start_s": 6.4,
+  "end_s": 7.4
+ },
+ "SenseCV-08-17-2026-UFC-PICI__51": {
+  "kind": "parada",
+  "side": null,
+  "start_s": 6.133,
+  "end_s": 7.133
+ },
+ "SenseCV-08-17-2026-UFC-PICI__52": {
+  "kind": "parada",
+  "side": null,
+  "start_s": 8.247,
+  "end_s": 9.247
+ },
+ "SenseCV-08-17-2026-UFC-PICI__53": {
+  "kind": "parada",
+  "side": null,
+  "start_s": 8.983,
+  "end_s": 9.983
+ },
+ "SenseCV-08-17-2026-UFC-PICI__54": {
+  "kind": "desvio",
+  "side": "esquerda",
+  "start_s": 3.968,
+  "end_s": 4.968
+ },
+ "SenseCV-08-17-2026-UFC-PICI__55": {
+  "kind": "desvio",
+  "side": "esquerda",
+  "start_s": 5.275,
+  "end_s": 6.275
+ },
+ "SenseCV-08-19-2026-UFC-PICI__01": {
+  "kind": "parada",
+  "side": null,
+  "start_s": 6.133,
+  "end_s": 7.133
+ },
+ "SenseCV-08-19-2026-UFC-PICI__02": {
+  "kind": "livre",
+  "side": null,
+  "start_s": 0.0,
+  "end_s": 6.9
+ },
+ "SenseCV-08-19-2026-UFC-PICI__03": {
+  "kind": "livre",
+  "side": null,
+  "start_s": 0.0,
+  "end_s": 13.5
+ },
+ "SenseCV-08-19-2026-UFC-PICI__04": {
+  "kind": "livre",
+  "side": null,
+  "start_s": 0.0,
+  "end_s": 5.64
+ },
+ "SenseCV-08-19-2026-UFC-PICI__05": {
+  "kind": "livre",
+  "side": null,
+  "start_s": 0.0,
+  "end_s": 7.771
+ },
+ "SenseCV-08-19-2026-UFC-PICI__06": {
+  "kind": "livre",
+  "side": null,
+  "start_s": 0.0,
+  "end_s": 26.72
+ },
+ "SenseCV-08-19-2026-UFC-PICI__07": {
+  "kind": "livre",
+  "side": null,
+  "start_s": 0.0,
+  "end_s": 15.024
+ },
+ "SenseCV-08-19-2026-UFC-PICI__08": {
+  "kind": "livre",
+  "side": null,
+  "start_s": 0.0,
+  "end_s": 13.955
+ },
+ "SenseCV-08-19-2026-UFC-PICI__09": {
+  "kind": "livre",
+  "side": null,
+  "start_s": 0.0,
+  "end_s": 23.646
+ },
+ "SenseCV-08-19-2026-UFC-PICI__10": {
+  "kind": "livre",
+  "side": null,
+  "start_s": 0.0,
+  "end_s": 9.945
+ },
+ "SenseCV-08-19-2026-UFC-PICI__11": {
+  "kind": "livre",
+  "side": null,
+  "start_s": 0.0,
+  "end_s": 9.898
+ },
+ "SenseCV-08-19-2026-UFC-PICI__12": {
+  "kind": "livre",
+  "side": null,
+  "start_s": 0.0,
+  "end_s": 10.976
+ },
+ "SenseCV-08-19-2026-UFC-PICI__13": {
+  "kind": "livre",
+  "side": null,
+  "start_s": 0.0,
+  "end_s": 11.752
+ },
+ "SenseCV-08-19-2026-UFC-PICI__14": {
+  "kind": "livre",
+  "side": null,
+  "start_s": 0.0,
+  "end_s": 9.803
+ },
+ "SenseCV-08-19-2026-UFC-PICI__15": {
+  "kind": "livre",
+  "side": null,
+  "start_s": 0.0,
+  "end_s": 9.851
+ },
+ "SenseCV-08-19-2026-UFC-PICI__16": {
+  "kind": "livre",
+  "side": null,
+  "start_s": 0.0,
+  "end_s": 10.408
+ },
+ "SenseCV-08-19-2026-UFC-PICI__17": {
+  "kind": "livre",
+  "side": null,
+  "start_s": 0.0,
+  "end_s": 10.974
+ },
+ "SenseCV-08-19-2026-UFC-PICI__18": {
+  "kind": "livre",
+  "side": null,
+  "start_s": 0.0,
+  "end_s": 10.159
+ },
+ "SenseCV-08-19-2026-UFC-PICI__19": {
+  "kind": "livre",
+  "side": null,
+  "start_s": 0.0,
+  "end_s": 10.753
+ },
+ "SenseCV-08-19-2026-UFC-PICI__20": {
+  "kind": "livre",
+  "side": null,
+  "start_s": 0.0,
+  "end_s": 10.676
+ },
+ "SenseCV-08-19-2026-UFC-PICI__21": {
+  "kind": "livre",
+  "side": null,
+  "start_s": 0.0,
+  "end_s": 10.369
+ },
+ "SenseCV-08-19-2026-UFC-PICI__22": {
+  "kind": "livre",
+  "side": null,
+  "start_s": 0.0,
+  "end_s": 11.143
+ },
+ "SenseCV-08-19-2026-UFC-PICI__23": {
+  "kind": "livre",
+  "side": null,
+  "start_s": 0.0,
+  "end_s": 11.278
+ },
+ "SenseCV-08-19-2026-UFC-PICI__24": {
+  "kind": "livre",
+  "side": null,
+  "start_s": 0.0,
+  "end_s": 12.313
+ },
+ "SenseCV-08-19-2026-UFC-PICI__25": {
+  "kind": "livre",
+  "side": null,
+  "start_s": 0.0,
+  "end_s": 10.697
+ },
+ "SenseCV-08-19-2026-UFC-PICI__26": {
+  "kind": "livre",
+  "side": null,
+  "start_s": 0.0,
+  "end_s": 10.875
+ },
+ "SenseCV-08-19-2026-UFC-PICI__27": {
+  "kind": "livre",
+  "side": null,
+  "start_s": 0.0,
+  "end_s": 10.723
+ },
+ "SenseCV-08-19-2026-UFC-PICI__28": {
+  "kind": "livre",
+  "side": null,
+  "start_s": 0.0,
+  "end_s": 10.641
+ },
+ "SenseCV-08-19-2026-UFC-PICI__29": {
+  "kind": "livre",
+  "side": null,
+  "start_s": 0.0,
+  "end_s": 10.733
+ },
+ "SenseCV-08-19-2026-UFC-PICI__30": {
+  "kind": "livre",
+  "side": null,
+  "start_s": 0.0,
+  "end_s": 7.7
+ },
+ "SenseCV-08-19-2026-UFC-PICI__31": {
+  "kind": "livre",
+  "side": null,
+  "start_s": 0.0,
+  "end_s": 6.423
+ },
+ "SenseCV-08-19-2026-UFC-PICI__32": {
+  "kind": "livre",
+  "side": null,
+  "start_s": 0.0,
+  "end_s": 5.575
+ },
+ "SenseCV-08-19-2026-UFC-PICI__33": {
+  "kind": "livre",
+  "side": null,
+  "start_s": 0.0,
+  "end_s": 6.497
+ },
+ "SenseCV-08-19-2026-UFC-PICI__34": {
+  "kind": "livre",
+  "side": null,
+  "start_s": 0.0,
+  "end_s": 7.282
+ },
+ "SenseCV-08-19-2026-UFC-PICI__35": {
+  "kind": "livre",
+  "side": null,
+  "start_s": 0.0,
+  "end_s": 5.932
+ },
+ "SenseCV-08-19-2026-UFC-PICI__36": {
+  "kind": "livre",
+  "side": null,
+  "start_s": 0.0,
+  "end_s": 7.278
+ },
+ "SenseCV-08-19-2026-UFC-PICI__37": {
+  "kind": "livre",
+  "side": null,
+  "start_s": 0.0,
+  "end_s": 7.257
+ },
+ "SenseCV-08-19-2026-UFC-PICI__38": {
+  "kind": "parada",
+  "side": null,
+  "start_s": 7.248,
+  "end_s": 8.248
+ },
+ "SenseCV-08-19-2026-UFC-PICI__39": {
+  "kind": "parada",
+  "side": null,
+  "start_s": 5.764,
+  "end_s": 6.764
+ },
+ "SenseCV-08-19-2026-UFC-PICI__40": {
+  "kind": "parada",
+  "side": null,
+  "start_s": 6.767,
+  "end_s": 7.767
+ },
+ "SenseCV-08-19-2026-UFC-PICI__41": {
+  "kind": "parada",
+  "side": null,
+  "start_s": 7.953,
+  "end_s": 8.953
+ },
+ "SenseCV-08-19-2026-UFC-PICI__42": {
+  "kind": "parada",
+  "side": null,
+  "start_s": 8.266,
+  "end_s": 9.266
+ },
+ "SenseCV-08-19-2026-UFC-PICI__43": {
+  "kind": "parada",
+  "side": null,
+  "start_s": 5.146,
+  "end_s": 6.146
+ },
+ "SenseCV-08-19-2026-UFC-PICI__44": {
+  "kind": "parada",
+  "side": null,
+  "start_s": 6.031,
+  "end_s": 7.031
+ },
+ "SenseCV-08-19-2026-UFC-PICI__45": {
+  "kind": "parada",
+  "side": null,
+  "start_s": 8.501,
+  "end_s": 9.501
+ },
+ "SenseCV-08-19-2026-UFC-PICI__46": {
+  "kind": "parada",
+  "side": null,
+  "start_s": 7.251,
+  "end_s": 8.251
+ },
+ "SenseCV-08-19-2026-UFC-PICI__47": {
+  "kind": "parada",
+  "side": null,
+  "start_s": 8.684,
+  "end_s": 9.684
+ },
+ "SenseCV-08-19-2026-UFC-PICI__48": {
+  "kind": "parada",
+  "side": null,
+  "start_s": 8.819,
+  "end_s": 9.819
+ },
+ "SenseCV-08-19-2026-UFC-PICI__49": {
+  "kind": "parada",
+  "side": null,
+  "start_s": 6.133,
+  "end_s": 7.133
+ },
+ "SenseCV-08-19-2026-UFC-PICI__50": {
+  "kind": "parada",
+  "side": null,
+  "start_s": 8.666,
+  "end_s": 9.666
+ },
+ "SenseCV-08-19-2026-UFC-PICI__51": {
+  "kind": "parada",
+  "side": null,
+  "start_s": 8.961,
+  "end_s": 9.961
+ },
+ "SenseCV-08-21-2026-UFC-PICI__01": {
+  "kind": "desvio",
+  "side": "direita",
+  "start_s": 4.667,
+  "end_s": 5.667
+ },
+ "SenseCV-08-21-2026-UFC-PICI__02": {
+  "kind": "desvio",
+  "side": "direita",
+  "start_s": 4.918,
+  "end_s": 5.918
+ },
+ "SenseCV-08-21-2026-UFC-PICI__03": {
+  "kind": "desvio",
+  "side": "direita",
+  "start_s": 4.233,
+  "end_s": 5.233
+ },
+ "SenseCV-08-21-2026-UFC-PICI__04": {
+  "kind": "desvio",
+  "side": "direita",
+  "start_s": 4.6,
+  "end_s": 5.6
+ },
+ "SenseCV-08-21-2026-UFC-PICI__05": {
+  "kind": "desvio",
+  "side": "direita",
+  "start_s": 4.392,
+  "end_s": 5.392
+ },
+ "SenseCV-08-21-2026-UFC-PICI__06": {
+  "kind": "desvio",
+  "side": "direita",
+  "start_s": 4.348,
+  "end_s": 5.348
+ },
+ "SenseCV-08-21-2026-UFC-PICI__07": {
+  "kind": "desvio",
+  "side": "direita",
+  "start_s": 5.036,
+  "end_s": 6.036
+ },
+ "SenseCV-08-21-2026-UFC-PICI__08": {
+  "kind": "desvio",
+  "side": "direita",
+  "start_s": 4.933,
+  "end_s": 5.933
+ },
+ "SenseCV-08-21-2026-UFC-PICI__09": {
+  "kind": "desvio",
+  "side": "direita",
+  "start_s": 6.1,
+  "end_s": 7.1
+ },
+ "SenseCV-08-21-2026-UFC-PICI__10": {
+  "kind": "desvio",
+  "side": "direita",
+  "start_s": 4.8,
+  "end_s": 5.8
+ },
+ "SenseCV-08-21-2026-UFC-PICI__11": {
+  "kind": "desvio",
+  "side": "esquerda",
+  "start_s": 4.526,
+  "end_s": 5.526
+ },
+ "SenseCV-08-21-2026-UFC-PICI__12": {
+  "kind": "desvio",
+  "side": "esquerda",
+  "start_s": 4.842,
+  "end_s": 5.842
+ },
+ "SenseCV-08-21-2026-UFC-PICI__13": {
+  "kind": "desvio",
+  "side": "esquerda",
+  "start_s": 2.958,
+  "end_s": 3.958
+ },
+ "SenseCV-08-21-2026-UFC-PICI__14": {
+  "kind": "desvio",
+  "side": "esquerda",
+  "start_s": 4.2,
+  "end_s": 5.2
+ },
+ "SenseCV-08-21-2026-UFC-PICI__15": {
+  "kind": "desvio",
+  "side": "esquerda",
+  "start_s": 4.867,
+  "end_s": 5.867
+ },
+ "SenseCV-08-21-2026-UFC-PICI__16": {
+  "kind": "desvio",
+  "side": "esquerda",
+  "start_s": 5.258,
+  "end_s": 6.258
+ },
+ "SenseCV-08-21-2026-UFC-PICI__17": {
+  "kind": "desvio",
+  "side": "esquerda",
+  "start_s": 2.921,
+  "end_s": 3.921
+ },
+ "SenseCV-08-21-2026-UFC-PICI__18": {
+  "kind": "desvio",
+  "side": "esquerda",
+  "start_s": 2.9,
+  "end_s": 3.9
+ },
+ "SenseCV-08-21-2026-UFC-PICI__19": {
+  "kind": "desvio",
+  "side": "esquerda",
+  "start_s": 4.733,
+  "end_s": 5.733
+ },
+ "SenseCV-08-21-2026-UFC-PICI__20": {
+  "kind": "desvio",
+  "side": "esquerda",
+  "start_s": 5.033,
+  "end_s": 6.033
+ },
+ "SenseCV-08-21-2026-UFC-PICI__21": {
+  "kind": "desvio",
+  "side": "direita",
+  "start_s": 5.2,
+  "end_s": 6.2
+ },
+ "SenseCV-08-21-2026-UFC-PICI__22": {
+  "kind": "desvio",
+  "side": "direita",
+  "start_s": 4.167,
+  "end_s": 5.167
+ },
+ "SenseCV-08-21-2026-UFC-PICI__23": {
+  "kind": "desvio",
+  "side": "direita",
+  "start_s": 2.308,
+  "end_s": 3.308
+ },
+ "SenseCV-08-21-2026-UFC-PICI__24": {
+  "kind": "desvio",
+  "side": "direita",
+  "start_s": 4.367,
+  "end_s": 5.367
+ },
+ "SenseCV-08-21-2026-UFC-PICI__25": {
+  "kind": "desvio",
+  "side": "direita",
+  "start_s": 4.842,
+  "end_s": 5.842
+ },
+ "SenseCV-08-21-2026-UFC-PICI__26": {
+  "kind": "desvio",
+  "side": "direita",
+  "start_s": 9.964,
+  "end_s": 10.964
+ },
+ "SenseCV-08-21-2026-UFC-PICI__27": {
+  "kind": "desvio",
+  "side": "direita",
+  "start_s": 5.071,
+  "end_s": 6.071
+ },
+ "SenseCV-08-21-2026-UFC-PICI__28": {
+  "kind": "desvio",
+  "side": "direita",
+  "start_s": 5.534,
+  "end_s": 6.534
+ },
+ "SenseCV-08-21-2026-UFC-PICI__29": {
+  "kind": "desvio",
+  "side": "direita",
+  "start_s": 5.755,
+  "end_s": 6.755
+ },
+ "SenseCV-08-21-2026-UFC-PICI__30": {
+  "kind": "desvio",
+  "side": "direita",
+  "start_s": 4.828,
+  "end_s": 5.828
+ },
+ "SenseCV-08-21-2026-UFC-PICI__31": {
+  "kind": "desvio",
+  "side": "esquerda",
+  "start_s": 5.167,
+  "end_s": 6.167
+ },
+ "SenseCV-08-21-2026-UFC-PICI__32": {
+  "kind": "desvio",
+  "side": "esquerda",
+  "start_s": 4.858,
+  "end_s": 5.858
+ },
+ "SenseCV-08-21-2026-UFC-PICI__33": {
+  "kind": "desvio",
+  "side": "esquerda",
+  "start_s": 5.142,
+  "end_s": 6.142
+ },
+ "SenseCV-08-21-2026-UFC-PICI__34": {
+  "kind": "desvio",
+  "side": "esquerda",
+  "start_s": 3.175,
+  "end_s": 4.175
+ },
+ "SenseCV-08-21-2026-UFC-PICI__35": {
+  "kind": "desvio",
+  "side": "esquerda",
+  "start_s": 5.275,
+  "end_s": 6.275
+ },
+ "SenseCV-08-21-2026-UFC-PICI__36": {
+  "kind": "desvio",
+  "side": "esquerda",
+  "start_s": 4.436,
+  "end_s": 5.436
+ },
+ "SenseCV-08-21-2026-UFC-PICI__37": {
+  "kind": "desvio",
+  "side": "esquerda",
+  "start_s": 4.767,
+  "end_s": 5.767
+ },
+ "SenseCV-08-21-2026-UFC-PICI__38": {
+  "kind": "desvio",
+  "side": "esquerda",
+  "start_s": 5.2,
+  "end_s": 6.2
+ },
+ "SenseCV-08-21-2026-UFC-PICI__39": {
+  "kind": "desvio",
+  "side": "esquerda",
+  "start_s": 4.922,
+  "end_s": 5.922
+ },
+ "SenseCV-08-21-2026-UFC-PICI__40": {
+  "kind": "desvio",
+  "side": "esquerda",
+  "start_s": 4.76,
+  "end_s": 5.76
+ },
+ "SenseCV-08-21-2026-UFC-PICI__41": {
+  "kind": "parada",
+  "side": null,
+  "start_s": 8.166,
+  "end_s": 9.166
+ },
+ "SenseCV-08-21-2026-UFC-PICI__42": {
+  "kind": "parada",
+  "side": null,
+  "start_s": 8.408,
+  "end_s": 9.408
+ },
+ "SenseCV-08-21-2026-UFC-PICI__43": {
+  "kind": "parada",
+  "side": null,
+  "start_s": 6.133,
+  "end_s": 7.133
+ },
+ "SenseCV-08-21-2026-UFC-PICI__44": {
+  "kind": "parada",
+  "side": null,
+  "start_s": 4.0,
+  "end_s": 5.0
+ },
+ "SenseCV-08-21-2026-UFC-PICI__45": {
+  "kind": "parada",
+  "side": null,
+  "start_s": 7.641,
+  "end_s": 8.641
+ },
+ "SenseCV-08-21-2026-UFC-PICI__46": {
+  "kind": "parada",
+  "side": null,
+  "start_s": 4.434,
+  "end_s": 5.434
+ },
+ "SenseCV-08-21-2026-UFC-PICI__47": {
+  "kind": "parada",
+  "side": null,
+  "start_s": 7.8,
+  "end_s": 8.8
+ },
+ "SenseCV-08-21-2026-UFC-PICI__48": {
+  "kind": "parada",
+  "side": null,
+  "start_s": 8.433,
+  "end_s": 9.433
+ },
+ "SenseCV-08-21-2026-UFC-PICI__49": {
+  "kind": "parada",
+  "side": null,
+  "start_s": 5.867,
+  "end_s": 6.867
+ },
+ "SenseCV-08-21-2026-UFC-PICI__50": {
+  "kind": "parada",
+  "side": null,
+  "start_s": 8.333,
+  "end_s": 9.333
+ },
+ "SenseCV-08-21-2026-UFC-PICI__51": {
+  "kind": "parada",
+  "side": null,
+  "start_s": 8.7,
+  "end_s": 9.7
+ },
+ "SenseCV-08-21-2026-UFC-PICI__52": {
+  "kind": "livre",
+  "side": null,
+  "start_s": 0.0,
+  "end_s": 8.87
+ },
+ "SenseCV-08-25-2026-UECE__01": {
+  "kind": "livre",
+  "side": null,
+  "start_s": 0.0,
+  "end_s": 9.375
+ },
+ "SenseCV-08-25-2026-UECE__02": {
+  "kind": "livre",
+  "side": null,
+  "start_s": 0.0,
+  "end_s": 8.871
+ },
+ "SenseCV-08-25-2026-UECE__03": {
+  "kind": "livre",
+  "side": null,
+  "start_s": 0.0,
+  "end_s": 9.333
+ },
+ "SenseCV-08-25-2026-UECE__04": {
+  "kind": "livre",
+  "side": null,
+  "start_s": 0.0,
+  "end_s": 8.975
+ },
+ "SenseCV-08-25-2026-UECE__05": {
+  "kind": "livre",
+  "side": null,
+  "start_s": 0.0,
+  "end_s": 10.233
+ },
+ "SenseCV-08-25-2026-UECE__06": {
+  "kind": "livre",
+  "side": null,
+  "start_s": 0.0,
+  "end_s": 9.4
+ },
+ "SenseCV-08-25-2026-UECE__07": {
+  "kind": "livre",
+  "side": null,
+  "start_s": 0.0,
+  "end_s": 9.618
+ },
+ "SenseCV-08-25-2026-UECE__08": {
+  "kind": "livre",
+  "side": null,
+  "start_s": 0.0,
+  "end_s": 10.866
+ },
+ "SenseCV-08-25-2026-UECE__09": {
+  "kind": "livre",
+  "side": null,
+  "start_s": 0.0,
+  "end_s": 10.013
+ },
+ "SenseCV-08-25-2026-UECE__10": {
+  "kind": "livre",
+  "side": null,
+  "start_s": 0.0,
+  "end_s": 8.633
+ },
+ "SenseCV-08-25-2026-UECE__11": {
+  "kind": "livre",
+  "side": null,
+  "start_s": 0.0,
+  "end_s": 8.492
+ },
+ "SenseCV-08-25-2026-UECE__12": {
+  "kind": "livre",
+  "side": null,
+  "start_s": 0.0,
+  "end_s": 10.175
+ },
+ "SenseCV-08-25-2026-UECE__13": {
+  "kind": "livre",
+  "side": null,
+  "start_s": 0.0,
+  "end_s": 9.3
+ },
+ "SenseCV-08-25-2026-UECE__14": {
+  "kind": "livre",
+  "side": null,
+  "start_s": 0.0,
+  "end_s": 21.337
+ },
+ "SenseCV-08-25-2026-UECE__15": {
+  "kind": "livre",
+  "side": null,
+  "start_s": 0.0,
+  "end_s": 9.541
+ },
+ "SenseCV-08-25-2026-UECE__16": {
+  "kind": "livre",
+  "side": null,
+  "start_s": 0.0,
+  "end_s": 9.46
+ },
+ "SenseCV-08-25-2026-UECE__17": {
+  "kind": "livre",
+  "side": null,
+  "start_s": 0.0,
+  "end_s": 20.166
+ },
+ "SenseCV-08-25-2026-UECE__18": {
+  "kind": "livre",
+  "side": null,
+  "start_s": 0.0,
+  "end_s": 20.592
+ },
+ "SenseCV-08-25-2026-UECE__19": {
+  "kind": "livre",
+  "side": null,
+  "start_s": 0.0,
+  "end_s": 23.866
+ },
+ "SenseCV-08-25-2026-UECE__20": {
+  "kind": "livre",
+  "side": null,
+  "start_s": 0.0,
+  "end_s": 8.366
+ },
+ "SenseCV-08-25-2026-UECE__21": {
+  "kind": "livre",
+  "side": null,
+  "start_s": 0.0,
+  "end_s": 11.46
+ },
+ "SenseCV-08-25-2026-UECE__22": {
+  "kind": "livre",
+  "side": null,
+  "start_s": 0.0,
+  "end_s": 10.833
+ },
+ "SenseCV-08-25-2026-UECE__23": {
+  "kind": "livre",
+  "side": null,
+  "start_s": 0.0,
+  "end_s": 10.914
+ },
+ "SenseCV-08-25-2026-UECE__24": {
+  "kind": "livre",
+  "side": null,
+  "start_s": 0.0,
+  "end_s": 15.513
+ },
+ "SenseCV-08-25-2026-UECE__25": {
+  "kind": "parada",
+  "side": null,
+  "start_s": 7.7,
+  "end_s": 8.7
+ },
+ "SenseCV-08-25-2026-UECE__26": {
+  "kind": "parada",
+  "side": null,
+  "start_s": 6.133,
+  "end_s": 7.133
+ },
+ "SenseCV-08-25-2026-UECE__27": {
+  "kind": "parada",
+  "side": null,
+  "start_s": 8.833,
+  "end_s": 9.833
+ },
+ "SenseCV-08-25-2026-UECE__28": {
+  "kind": "parada",
+  "side": null,
+  "start_s": 9.066,
+  "end_s": 10.066
+ },
+ "SenseCV-08-25-2026-UECE__29": {
+  "kind": "parada",
+  "side": null,
+  "start_s": 7.633,
+  "end_s": 8.633
+ },
+ "SenseCV-08-25-2026-UECE__30": {
+  "kind": "parada",
+  "side": null,
+  "start_s": 6.133,
+  "end_s": 7.133
+ },
+ "SenseCV-08-25-2026-UECE__31": {
+  "kind": "parada",
+  "side": null,
+  "start_s": 7.733,
+  "end_s": 8.733
+ },
+ "SenseCV-08-25-2026-UECE__32": {
+  "kind": "parada",
+  "side": null,
+  "start_s": 5.6,
+  "end_s": 6.6
+ },
+ "SenseCV-08-25-2026-UECE__33": {
+  "kind": "parada",
+  "side": null,
+  "start_s": 7.2,
+  "end_s": 8.2
+ },
+ "SenseCV-08-25-2026-UECE__34": {
+  "kind": "parada",
+  "side": null,
+  "start_s": 7.71,
+  "end_s": 8.71
+ },
+ "SenseCV-08-25-2026-UECE__35": {
+  "kind": "parada",
+  "side": null,
+  "start_s": 7.075,
+  "end_s": 8.075
+ },
+ "SenseCV-08-25-2026-UECE__36": {
+  "kind": "parada",
+  "side": null,
+  "start_s": 6.3,
+  "end_s": 7.3
+ },
+ "SenseCV-08-25-2026-UECE__37": {
+  "kind": "parada",
+  "side": null,
+  "start_s": 5.333,
+  "end_s": 6.333
+ },
+ "SenseCV-08-25-2026-UECE__38": {
+  "kind": "parada",
+  "side": null,
+  "start_s": 5.6,
+  "end_s": 6.6
+ },
+ "SenseCV-08-25-2026-UECE__39": {
+  "kind": "parada",
+  "side": null,
+  "start_s": 5.6,
+  "end_s": 6.6
+ },
+ "SenseCV-08-25-2026-UECE__40": {
+  "kind": "parada",
+  "side": null,
+  "start_s": 7.533,
+  "end_s": 8.533
+ },
+ "SenseCV-08-26-2026-UECE__01": {
+  "kind": "desvio",
+  "side": "esquerda",
+  "start_s": 4.5,
+  "end_s": 5.5
+ },
+ "SenseCV-08-26-2026-UECE__02": {
+  "kind": "desvio",
+  "side": "esquerda",
+  "start_s": 5.067,
+  "end_s": 6.067
+ },
+ "SenseCV-08-26-2026-UECE__03": {
+  "kind": "desvio",
+  "side": "esquerda",
+  "start_s": 4.679,
+  "end_s": 5.679
+ },
+ "SenseCV-08-26-2026-UECE__04": {
+  "kind": "desvio",
+  "side": "esquerda",
+  "start_s": 5.525,
+  "end_s": 6.525
+ },
+ "SenseCV-08-26-2026-UECE__05": {
+  "kind": "desvio",
+  "side": "esquerda",
+  "start_s": 4.8,
+  "end_s": 5.8
+ },
+ "SenseCV-08-26-2026-UECE__06": {
+  "kind": "desvio",
+  "side": "direita",
+  "start_s": 4.992,
+  "end_s": 5.992
+ },
+ "SenseCV-08-26-2026-UECE__07": {
+  "kind": "desvio",
+  "side": "direita",
+  "start_s": 2.633,
+  "end_s": 3.633
+ },
+ "SenseCV-08-26-2026-UECE__08": {
+  "kind": "desvio",
+  "side": "direita",
+  "start_s": 5.0,
+  "end_s": 6.0
+ },
+ "SenseCV-08-26-2026-UECE__09": {
+  "kind": "desvio",
+  "side": "direita",
+  "start_s": 4.8,
+  "end_s": 5.8
+ },
+ "SenseCV-08-26-2026-UECE__10": {
+  "kind": "desvio",
+  "side": "direita",
+  "start_s": 5.135,
+  "end_s": 6.135
+ },
+ "SenseCV-08-26-2026-UECE__11": {
+  "kind": "desvio",
+  "side": "esquerda",
+  "start_s": 5.792,
+  "end_s": 6.792
+ },
+ "SenseCV-08-26-2026-UECE__12": {
+  "kind": "desvio",
+  "side": "esquerda",
+  "start_s": 4.933,
+  "end_s": 5.933
+ },
+ "SenseCV-08-26-2026-UECE__13": {
+  "kind": "desvio",
+  "side": "esquerda",
+  "start_s": 2.103,
+  "end_s": 3.103
+ },
+ "SenseCV-08-26-2026-UECE__14": {
+  "kind": "desvio",
+  "side": "esquerda",
+  "start_s": 4.725,
+  "end_s": 5.725
+ },
+ "SenseCV-08-26-2026-UECE__15": {
+  "kind": "desvio",
+  "side": "esquerda",
+  "start_s": 5.492,
+  "end_s": 6.492
+ },
+ "SenseCV-08-26-2026-UECE__16": {
+  "kind": "desvio",
+  "side": "direita",
+  "start_s": 5.008,
+  "end_s": 6.008
+ },
+ "SenseCV-08-26-2026-UECE__17": {
+  "kind": "desvio",
+  "side": "direita",
+  "start_s": 5.3,
+  "end_s": 6.3
+ },
+ "SenseCV-08-26-2026-UECE__18": {
+  "kind": "desvio",
+  "side": "direita",
+  "start_s": 5.033,
+  "end_s": 6.033
+ },
+ "SenseCV-08-26-2026-UECE__19": {
+  "kind": "desvio",
+  "side": "direita",
+  "start_s": 5.516,
+  "end_s": 6.516
+ },
+ "SenseCV-08-26-2026-UECE__20": {
+  "kind": "desvio",
+  "side": "direita",
+  "start_s": 5.664,
+  "end_s": 6.664
+ },
+ "SenseCV-08-26-2026-UECE__21": {
+  "kind": "desvio",
+  "side": "esquerda",
+  "start_s": 5.833,
+  "end_s": 6.833
+ },
+ "SenseCV-08-26-2026-UECE__22": {
+  "kind": "desvio",
+  "side": "esquerda",
+  "start_s": 5.21,
+  "end_s": 6.21
+ },
+ "SenseCV-08-26-2026-UECE__23": {
+  "kind": "desvio",
+  "side": "esquerda",
+  "start_s": 5.533,
+  "end_s": 6.533
+ },
+ "SenseCV-08-26-2026-UECE__24": {
+  "kind": "desvio",
+  "side": "esquerda",
+  "start_s": 5.6,
+  "end_s": 6.6
+ },
+ "SenseCV-08-26-2026-UECE__25": {
+  "kind": "desvio",
+  "side": "esquerda",
+  "start_s": 3.341,
+  "end_s": 4.341
+ },
+ "SenseCV-08-26-2026-UECE__26": {
+  "kind": "desvio",
+  "side": "direita",
+  "start_s": 5.23,
+  "end_s": 6.23
+ },
+ "SenseCV-08-26-2026-UECE__27": {
+  "kind": "desvio",
+  "side": "direita",
+  "start_s": 5.3,
+  "end_s": 6.3
+ },
+ "SenseCV-08-26-2026-UECE__28": {
+  "kind": "desvio",
+  "side": "direita",
+  "start_s": 5.633,
+  "end_s": 6.633
+ },
+ "SenseCV-08-26-2026-UECE__29": {
+  "kind": "desvio",
+  "side": "direita",
+  "start_s": 5.481,
+  "end_s": 6.481
+ },
+ "SenseCV-08-26-2026-UECE__30": {
+  "kind": "desvio",
+  "side": "direita",
+  "start_s": 5.69,
+  "end_s": 6.69
+ },
+ "SenseCV-08-26-2026-UECE__31": {
+  "kind": "desvio",
+  "side": "esquerda",
+  "start_s": 2.1,
+  "end_s": 3.1
+ },
+ "SenseCV-08-26-2026-UECE__32": {
+  "kind": "desvio",
+  "side": "esquerda",
+  "start_s": 5.667,
+  "end_s": 6.667
+ },
+ "SenseCV-08-26-2026-UECE__33": {
+  "kind": "desvio",
+  "side": "esquerda",
+  "start_s": 5.792,
+  "end_s": 6.792
+ },
+ "SenseCV-08-26-2026-UECE__34": {
+  "kind": "desvio",
+  "side": "esquerda",
+  "start_s": 6.742,
+  "end_s": 7.742
+ },
+ "SenseCV-08-26-2026-UECE__35": {
+  "kind": "desvio",
+  "side": "esquerda",
+  "start_s": 9.408,
+  "end_s": 10.408
+ },
+ "SenseCV-08-26-2026-UECE__36": {
+  "kind": "desvio",
+  "side": "esquerda",
+  "start_s": 6.2,
+  "end_s": 7.2
+ },
+ "SenseCV-08-26-2026-UECE__37": {
+  "kind": "desvio",
+  "side": "direita",
+  "start_s": 5.633,
+  "end_s": 6.633
+ },
+ "SenseCV-08-26-2026-UECE__38": {
+  "kind": "desvio",
+  "side": "direita",
+  "start_s": 6.067,
+  "end_s": 7.067
+ },
+ "SenseCV-08-26-2026-UECE__39": {
+  "kind": "desvio",
+  "side": "direita",
+  "start_s": 5.767,
+  "end_s": 6.767
+ },
+ "SenseCV-08-26-2026-UECE__40": {
+  "kind": "desvio",
+  "side": "direita",
+  "start_s": 5.967,
+  "end_s": 6.967
+ },
+ "SenseCV-08-26-2026-UECE__41": {
+  "kind": "desvio",
+  "side": "direita",
+  "start_s": 6.367,
+  "end_s": 7.367
+ },
+ "SenseCV-08-26-2026-UECE__42": {
+  "kind": "desvio",
+  "side": "direita",
+  "start_s": 5.658,
+  "end_s": 6.658
+ },
+ "SenseCV-09-02-2026-UFC__01": {
+  "kind": "parada",
+  "side": null,
+  "start_s": 8.161,
+  "end_s": 9.161
+ },
+ "SenseCV-09-02-2026-UFC__02": {
+  "kind": "parada",
+  "side": null,
+  "start_s": 6.077,
+  "end_s": 7.077
+ },
+ "SenseCV-09-02-2026-UFC__03": {
+  "kind": "parada",
+  "side": null,
+  "start_s": 5.333,
+  "end_s": 6.333
+ },
+ "SenseCV-09-02-2026-UFC__04": {
+  "kind": "parada",
+  "side": null,
+  "start_s": 8.669,
+  "end_s": 9.669
+ },
+ "SenseCV-09-02-2026-UFC__05": {
+  "kind": "parada",
+  "side": null,
+  "start_s": 9.0,
+  "end_s": 10.0
+ },
+ "SenseCV-09-02-2026-UFC__06": {
+  "kind": "parada",
+  "side": null,
+  "start_s": 8.729,
+  "end_s": 9.729
+ },
+ "SenseCV-09-02-2026-UFC__07": {
+  "kind": "parada",
+  "side": null,
+  "start_s": 7.01,
+  "end_s": 8.01
+ },
+ "SenseCV-09-02-2026-UFC__08": {
+  "kind": "parada",
+  "side": null,
+  "start_s": 8.687,
+  "end_s": 9.687
+ },
+ "SenseCV-09-02-2026-UFC__09": {
+  "kind": "parada",
+  "side": null,
+  "start_s": 5.6,
+  "end_s": 6.6
+ },
+ "SenseCV-09-02-2026-UFC__10": {
+  "kind": "parada",
+  "side": null,
+  "start_s": 9.11,
+  "end_s": 10.11
+ },
+ "SenseCV-09-02-2026-UFC__11": {
+  "kind": "parada",
+  "side": null,
+  "start_s": 7.953,
+  "end_s": 8.953
+ },
+ "SenseCV-09-02-2026-UFC__12": {
+  "kind": "parada",
+  "side": null,
+  "start_s": 8.128,
+  "end_s": 9.128
+ },
+ "SenseCV-09-02-2026-UFC__13": {
+  "kind": "parada",
+  "side": null,
+  "start_s": 7.85,
+  "end_s": 8.85
+ },
+ "SenseCV-09-02-2026-UFC__14": {
+  "kind": "parada",
+  "side": null,
+  "start_s": 9.387,
+  "end_s": 10.387
+ },
+ "SenseCV-09-02-2026-UFC__15": {
+  "kind": "parada",
+  "side": null,
+  "start_s": 9.001,
+  "end_s": 10.001
+ },
+ "SenseCV-09-02-2026-UFC__16": {
+  "kind": "parada",
+  "side": null,
+  "start_s": 6.4,
+  "end_s": 7.4
+ },
+ "SenseCV-09-02-2026-UFC__17": {
+  "kind": "parada",
+  "side": null,
+  "start_s": 7.718,
+  "end_s": 8.718
+ },
+ "SenseCV-09-02-2026-UFC__18": {
+  "kind": "parada",
+  "side": null,
+  "start_s": 8.852,
+  "end_s": 9.852
+ },
+ "SenseCV-09-02-2026-UFC__19": {
+  "kind": "parada",
+  "side": null,
+  "start_s": 9.296,
+  "end_s": 10.296
+ },
+ "SenseCV-09-02-2026-UFC__20": {
+  "kind": "parada",
+  "side": null,
+  "start_s": 9.308,
+  "end_s": 10.308
+ },
+ "SenseCV-09-08-2026-UNIFOR__01": {
+  "kind": "livre",
+  "side": null,
+  "start_s": 0.0,
+  "end_s": 24.5
+ },
+ "SenseCV-09-08-2026-UNIFOR__02": {
+  "kind": "livre",
+  "side": null,
+  "start_s": 0.0,
+  "end_s": 21.566
+ },
+ "SenseCV-09-08-2026-UNIFOR__03": {
+  "kind": "livre",
+  "side": null,
+  "start_s": 0.0,
+  "end_s": 7.833
+ },
+ "SenseCV-09-08-2026-UNIFOR__04": {
+  "kind": "livre",
+  "side": null,
+  "start_s": 0.0,
+  "end_s": 9.3
+ },
+ "SenseCV-09-08-2026-UNIFOR__05": {
+  "kind": "livre",
+  "side": null,
+  "start_s": 0.0,
+  "end_s": 14.633
+ },
+ "SenseCV-09-08-2026-UNIFOR__06": {
+  "kind": "livre",
+  "side": null,
+  "start_s": 0.0,
+  "end_s": 18.775
+ },
+ "SenseCV-09-08-2026-UNIFOR__07": {
+  "kind": "livre",
+  "side": null,
+  "start_s": 0.0,
+  "end_s": 23.4
+ },
+ "SenseCV-09-08-2026-UNIFOR__08": {
+  "kind": "livre",
+  "side": null,
+  "start_s": 0.0,
+  "end_s": 28.133
+ },
+ "SenseCV-09-08-2026-UNIFOR__09": {
+  "kind": "livre",
+  "side": null,
+  "start_s": 0.0,
+  "end_s": 24.233
+ },
+ "SenseCV-09-08-2026-UNIFOR__10": {
+  "kind": "livre",
+  "side": null,
+  "start_s": 0.0,
+  "end_s": 27.299
+ },
+ "SenseCV-09-08-2026-UNIFOR__11": {
+  "kind": "livre",
+  "side": null,
+  "start_s": 0.0,
+  "end_s": 22.733
+ },
+ "SenseCV-09-08-2026-UNIFOR__12": {
+  "kind": "livre",
+  "side": null,
+  "start_s": 0.0,
+  "end_s": 24.8
+ },
+ "SenseCV-09-08-2026-UNIFOR__13": {
+  "kind": "livre",
+  "side": null,
+  "start_s": 0.0,
+  "end_s": 28.533
+ },
+ "SenseCV-09-08-2026-UNIFOR__14": {
+  "kind": "livre",
+  "side": null,
+  "start_s": 0.0,
+  "end_s": 27.366
+ },
+ "SenseCV-09-08-2026-UNIFOR__15": {
+  "kind": "livre",
+  "side": null,
+  "start_s": 0.0,
+  "end_s": 15.366
+ },
+ "SenseCV-09-08-2026-UNIFOR__16": {
+  "kind": "livre",
+  "side": null,
+  "start_s": 0.0,
+  "end_s": 14.333
+ },
+ "SenseCV-09-08-2026-UNIFOR__17": {
+  "kind": "livre",
+  "side": null,
+  "start_s": 0.0,
+  "end_s": 12.4
+ },
+ "SenseCV-09-08-2026-UNIFOR__18": {
+  "kind": "livre",
+  "side": null,
+  "start_s": 0.0,
+  "end_s": 12.3
+ },
+ "SenseCV-09-08-2026-UNIFOR__19": {
+  "kind": "livre",
+  "side": null,
+  "start_s": 0.0,
+  "end_s": 15.833
+ },
+ "SenseCV-09-08-2026-UNIFOR__20": {
+  "kind": "livre",
+  "side": null,
+  "start_s": 0.0,
+  "end_s": 14.8
+ },
+ "SenseCV-09-08-2026-UNIFOR__21": {
+  "kind": "livre",
+  "side": null,
+  "start_s": 0.0,
+  "end_s": 17.9
+ },
+ "SenseCV-09-08-2026-UNIFOR__22": {
+  "kind": "livre",
+  "side": null,
+  "start_s": 0.0,
+  "end_s": 27.233
+ },
+ "SenseCV-09-08-2026-UNIFOR__23": {
+  "kind": "livre",
+  "side": null,
+  "start_s": 0.0,
+  "end_s": 28.933
+ },
+ "SenseCV-09-08-2026-UNIFOR__24": {
+  "kind": "livre",
+  "side": null,
+  "start_s": 0.0,
+  "end_s": 31.633
+ },
+ "SenseCV-09-08-2026-UNIFOR__25": {
+  "kind": "livre",
+  "side": null,
+  "start_s": 0.0,
+  "end_s": 30.899
+ },
+ "SenseCV-09-08-2026-UNIFOR__26": {
+  "kind": "livre",
+  "side": null,
+  "start_s": 0.0,
+  "end_s": 14.633
+ },
+ "SenseCV-09-08-2026-UNIFOR__27": {
+  "kind": "livre",
+  "side": null,
+  "start_s": 0.0,
+  "end_s": 13.325
+ },
+ "SenseCV-09-08-2026-UNIFOR__28": {
+  "kind": "livre",
+  "side": null,
+  "start_s": 0.0,
+  "end_s": 14.475
+ },
+ "SenseCV-09-08-2026-UNIFOR__29": {
+  "kind": "livre",
+  "side": null,
+  "start_s": 0.0,
+  "end_s": 14.666
+ },
+ "SenseCV-09-08-2026-UNIFOR__30": {
+  "kind": "livre",
+  "side": null,
+  "start_s": 0.0,
+  "end_s": 15.775
+ },
+ "SenseCV-09-08-2026-UNIFOR__31": {
+  "kind": "livre",
+  "side": null,
+  "start_s": 0.0,
+  "end_s": 14.4
+ },
+ "SenseCV-09-08-2026-UNIFOR__32": {
+  "kind": "livre",
+  "side": null,
+  "start_s": 0.0,
+  "end_s": 9.533
+ },
+ "SenseCV-09-08-2026-UNIFOR__33": {
+  "kind": "livre",
+  "side": null,
+  "start_s": 0.0,
+  "end_s": 12.933
+ },
+ "SenseCV-09-08-2026-UNIFOR__34": {
+  "kind": "livre",
+  "side": null,
+  "start_s": 0.0,
+  "end_s": 11.666
+ },
+ "SenseCV-09-08-2026-UNIFOR__35": {
+  "kind": "livre",
+  "side": null,
+  "start_s": 0.0,
+  "end_s": 17.833
+ },
+ "SenseCV-09-08-2026-UNIFOR__36": {
+  "kind": "livre",
+  "side": null,
+  "start_s": 0.0,
+  "end_s": 7.667
+ },
+ "SenseCV-09-08-2026-UNIFOR__37": {
+  "kind": "livre",
+  "side": null,
+  "start_s": 0.0,
+  "end_s": 7.633
+ },
+ "SenseCV-09-08-2026-UNIFOR__38": {
+  "kind": "livre",
+  "side": null,
+  "start_s": 0.0,
+  "end_s": 8.633
+ },
+ "SenseCV-09-08-2026-UNIFOR__39": {
+  "kind": "livre",
+  "side": null,
+  "start_s": 0.0,
+  "end_s": 7.8
+ },
+ "SenseCV-09-08-2026-UNIFOR__40": {
+  "kind": "livre",
+  "side": null,
+  "start_s": 0.0,
+  "end_s": 8.433
+ },
+ "SenseCV-09-08-2026-UNIFOR__41": {
+  "kind": "livre",
+  "side": null,
+  "start_s": 0.0,
+  "end_s": 8.533
+ },
+ "SenseCV-09-08-2026-UNIFOR__42": {
+  "kind": "livre",
+  "side": null,
+  "start_s": 0.0,
+  "end_s": 8.167
+ },
+ "SenseCV-09-08-2026-UNIFOR__43": {
+  "kind": "livre",
+  "side": null,
+  "start_s": 0.0,
+  "end_s": 8.233
+ },
+ "SenseCV-09-08-2026-UNIFOR__44": {
+  "kind": "livre",
+  "side": null,
+  "start_s": 0.0,
+  "end_s": 8.433
+ },
+ "SenseCV-09-08-2026-UNIFOR__45": {
+  "kind": "livre",
+  "side": null,
+  "start_s": 0.0,
+  "end_s": 11.1
+ },
+ "SenseCV-09-08-2026-UNIFOR__46": {
+  "kind": "livre",
+  "side": null,
+  "start_s": 0.0,
+  "end_s": 13.0
+ },
+ "SenseCV-09-08-2026-UNIFOR__47": {
+  "kind": "livre",
+  "side": null,
+  "start_s": 0.0,
+  "end_s": 19.1
+ },
+ "SenseCV-09-08-2026-UNIFOR__48": {
+  "kind": "livre",
+  "side": null,
+  "start_s": 0.0,
+  "end_s": 11.733
+ },
+ "SenseCV-09-08-2026-UNIFOR__49": {
+  "kind": "parada",
+  "side": null,
+  "start_s": 8.6,
+  "end_s": 9.6
+ },
+ "SenseCV-09-08-2026-UNIFOR__50": {
+  "kind": "parada",
+  "side": null,
+  "start_s": 6.667,
+  "end_s": 7.667
+ },
+ "SenseCV-09-08-2026-UNIFOR__51": {
+  "kind": "parada",
+  "side": null,
+  "start_s": 8.633,
+  "end_s": 9.633
+ },
+ "SenseCV-09-08-2026-UNIFOR__52": {
+  "kind": "parada",
+  "side": null,
+  "start_s": 6.667,
+  "end_s": 7.667
+ },
+ "SenseCV-09-08-2026-UNIFOR__53": {
+  "kind": "parada",
+  "side": null,
+  "start_s": 8.666,
+  "end_s": 9.666
+ },
+ "SenseCV-09-08-2026-UNIFOR__54": {
+  "kind": "parada",
+  "side": null,
+  "start_s": 8.366,
+  "end_s": 9.366
+ },
+ "SenseCV-09-08-2026-UNIFOR__55": {
+  "kind": "parada",
+  "side": null,
+  "start_s": 9.566,
+  "end_s": 10.566
+ },
+ "SenseCV-09-08-2026-UNIFOR__56": {
+  "kind": "parada",
+  "side": null,
+  "start_s": 6.4,
+  "end_s": 7.4
+ },
+ "SenseCV-09-08-2026-UNIFOR__57": {
+  "kind": "parada",
+  "side": null,
+  "start_s": 9.033,
+  "end_s": 10.033
+ },
+ "SenseCV-09-08-2026-UNIFOR__58": {
+  "kind": "parada",
+  "side": null,
+  "start_s": 8.266,
+  "end_s": 9.266
+ },
+ "SenseCV-09-08-2026-UNIFOR__59": {
+  "kind": "parada",
+  "side": null,
+  "start_s": 8.266,
+  "end_s": 9.266
+ },
+ "SenseCV-09-08-2026-UNIFOR__60": {
+  "kind": "parada",
+  "side": null,
+  "start_s": 8.933,
+  "end_s": 9.933
+ },
+ "SenseCV-09-08-2026-UNIFOR__61": {
+  "kind": "parada",
+  "side": null,
+  "start_s": 6.667,
+  "end_s": 7.667
+ },
+ "SenseCV-09-08-2026-UNIFOR__62": {
+  "kind": "parada",
+  "side": null,
+  "start_s": 6.666,
+  "end_s": 7.666
+ },
+ "SenseCV-09-08-2026-UNIFOR__63": {
+  "kind": "parada",
+  "side": null,
+  "start_s": 6.4,
+  "end_s": 7.4
+ },
+ "SenseCV-09-08-2026-UNIFOR__64": {
+  "kind": "parada",
+  "side": null,
+  "start_s": 5.333,
+  "end_s": 6.333
+ },
+ "SenseCV-09-08-2026-UNIFOR__65": {
+  "kind": "parada",
+  "side": null,
+  "start_s": 8.0,
+  "end_s": 9.0
+ },
+ "SenseCV-09-08-2026-UNIFOR__66": {
+  "kind": "parada",
+  "side": null,
+  "start_s": 9.3,
+  "end_s": 10.3
+ },
+ "SenseCV-09-08-2026-UNIFOR__67": {
+  "kind": "parada",
+  "side": null,
+  "start_s": 6.133,
+  "end_s": 7.133
+ },
+ "SenseCV-09-08-2026-UNIFOR__68": {
+  "kind": "parada",
+  "side": null,
+  "start_s": 8.5,
+  "end_s": 9.5
+ },
+ "SenseCV-09-08-2026-UNIFOR__69": {
+  "kind": "parada",
+  "side": null,
+  "start_s": 7.2,
+  "end_s": 8.2
+ },
+ "SenseCV-09-08-2026-UNIFOR__70": {
+  "kind": "parada",
+  "side": null,
+  "start_s": 9.433,
+  "end_s": 10.433
+ },
+ "SenseCV-09-08-2026-UNIFOR__71": {
+  "kind": "parada",
+  "side": null,
+  "start_s": 8.0,
+  "end_s": 9.0
+ },
+ "SenseCV-09-08-2026-UNIFOR__72": {
+  "kind": "parada",
+  "side": null,
+  "start_s": 6.933,
+  "end_s": 7.933
+ },
+ "SenseCV-09-08-2026-UNIFOR__73": {
+  "kind": "parada",
+  "side": null,
+  "start_s": 9.333,
+  "end_s": 10.333
+ },
+ "SenseCV-09-08-2026-UNIFOR__74": {
+  "kind": "parada",
+  "side": null,
+  "start_s": 6.4,
+  "end_s": 7.4
+ },
+ "SenseCV-09-08-2026-UNIFOR__75": {
+  "kind": "parada",
+  "side": null,
+  "start_s": 8.266,
+  "end_s": 9.266
+ },
+ "SenseCV-09-08-2026-UNIFOR__76": {
+  "kind": "parada",
+  "side": null,
+  "start_s": 5.333,
+  "end_s": 6.333
+ },
+ "SenseCV-09-08-2026-UNIFOR__77": {
+  "kind": "parada",
+  "side": null,
+  "start_s": 8.233,
+  "end_s": 9.233
+ },
+ "SenseCV-09-08-2026-UNIFOR__78": {
+  "kind": "parada",
+  "side": null,
+  "start_s": 5.6,
+  "end_s": 6.6
+ },
+ "SenseCV-09-08-2026-UNIFOR__79": {
+  "kind": "parada",
+  "side": null,
+  "start_s": 9.633,
+  "end_s": 10.633
+ },
+ "SenseCV-09-08-2026-UNIFOR__80": {
+  "kind": "parada",
+  "side": null,
+  "start_s": 8.533,
+  "end_s": 9.533
+ },
+ "SenseCV-09-10-2026-UNIFOR-ANDRE__01": {
+  "kind": "desvio",
+  "side": "esquerda",
+  "start_s": 3.3,
+  "end_s": 4.3
+ },
+ "SenseCV-09-10-2026-UNIFOR-ANDRE__02": {
+  "kind": "desvio",
+  "side": "esquerda",
+  "start_s": 4.267,
+  "end_s": 5.267
+ },
+ "SenseCV-09-10-2026-UNIFOR-ANDRE__03": {
+  "kind": "desvio",
+  "side": "esquerda",
+  "start_s": 4.967,
+  "end_s": 5.967
+ },
+ "SenseCV-09-10-2026-UNIFOR-ANDRE__04": {
+  "kind": "desvio",
+  "side": "esquerda",
+  "start_s": 4.867,
+  "end_s": 5.867
+ },
+ "SenseCV-09-10-2026-UNIFOR-ANDRE__05": {
+  "kind": "desvio",
+  "side": "esquerda",
+  "start_s": 5.667,
+  "end_s": 6.667
+ },
+ "SenseCV-09-10-2026-UNIFOR-ANDRE__06": {
+  "kind": "desvio",
+  "side": "esquerda",
+  "start_s": 3.2,
+  "end_s": 4.2
+ },
+ "SenseCV-09-10-2026-UNIFOR-ANDRE__07": {
+  "kind": "desvio",
+  "side": "esquerda",
+  "start_s": 5.867,
+  "end_s": 6.867
+ },
+ "SenseCV-09-10-2026-UNIFOR-ANDRE__08": {
+  "kind": "desvio",
+  "side": "esquerda",
+  "start_s": 6.2,
+  "end_s": 7.2
+ },
+ "SenseCV-09-10-2026-UNIFOR-ANDRE__09": {
+  "kind": "desvio",
+  "side": "esquerda",
+  "start_s": 4.933,
+  "end_s": 5.933
+ },
+ "SenseCV-09-10-2026-UNIFOR-ANDRE__10": {
+  "kind": "desvio",
+  "side": "esquerda",
+  "start_s": 5.5,
+  "end_s": 6.5
+ },
+ "SenseCV-09-10-2026-UNIFOR-ANDRE__11": {
+  "kind": "desvio",
+  "side": "direita",
+  "start_s": 5.3,
+  "end_s": 6.3
+ },
+ "SenseCV-09-10-2026-UNIFOR-ANDRE__12": {
+  "kind": "desvio",
+  "side": "direita",
+  "start_s": 5.6,
+  "end_s": 6.6
+ },
+ "SenseCV-09-10-2026-UNIFOR-ANDRE__13": {
+  "kind": "desvio",
+  "side": "direita",
+  "start_s": 5.233,
+  "end_s": 6.233
+ },
+ "SenseCV-09-10-2026-UNIFOR-ANDRE__14": {
+  "kind": "desvio",
+  "side": "direita",
+  "start_s": 6.0,
+  "end_s": 7.0
+ },
+ "SenseCV-09-10-2026-UNIFOR-ANDRE__15": {
+  "kind": "desvio",
+  "side": "direita",
+  "start_s": 5.6,
+  "end_s": 6.6
+ },
+ "SenseCV-09-10-2026-UNIFOR-ANDRE__16": {
+  "kind": "desvio",
+  "side": "direita",
+  "start_s": 5.0,
+  "end_s": 6.0
+ },
+ "SenseCV-09-10-2026-UNIFOR-ANDRE__17": {
+  "kind": "desvio",
+  "side": "direita",
+  "start_s": 5.867,
+  "end_s": 6.867
+ },
+ "SenseCV-09-10-2026-UNIFOR-ANDRE__18": {
+  "kind": "desvio",
+  "side": "direita",
+  "start_s": 6.0,
+  "end_s": 7.0
+ },
+ "SenseCV-09-10-2026-UNIFOR-ANDRE__19": {
+  "kind": "desvio",
+  "side": "direita",
+  "start_s": 5.833,
+  "end_s": 6.833
+ },
+ "SenseCV-09-10-2026-UNIFOR-ANDRE__20": {
+  "kind": "desvio",
+  "side": "direita",
+  "start_s": 5.9,
+  "end_s": 6.9
+ },
+ "SenseCV-09-10-2026-UNIFOR-ANDRE__21": {
+  "kind": "desvio",
+  "side": "esquerda",
+  "start_s": 6.467,
+  "end_s": 7.467
+ },
+ "SenseCV-09-10-2026-UNIFOR-ANDRE__22": {
+  "kind": "desvio",
+  "side": "esquerda",
+  "start_s": 5.8,
+  "end_s": 6.8
+ },
+ "SenseCV-09-10-2026-UNIFOR-ANDRE__23": {
+  "kind": "desvio",
+  "side": "esquerda",
+  "start_s": 5.133,
+  "end_s": 6.133
+ },
+ "SenseCV-09-10-2026-UNIFOR-ANDRE__24": {
+  "kind": "desvio",
+  "side": "esquerda",
+  "start_s": 3.4,
+  "end_s": 4.4
+ },
+ "SenseCV-09-10-2026-UNIFOR-ANDRE__25": {
+  "kind": "desvio",
+  "side": "esquerda",
+  "start_s": 3.6,
+  "end_s": 4.6
+ },
+ "SenseCV-09-10-2026-UNIFOR-ANDRE__26": {
+  "kind": "desvio",
+  "side": "direita",
+  "start_s": 5.567,
+  "end_s": 6.567
+ },
+ "SenseCV-09-10-2026-UNIFOR-ANDRE__27": {
+  "kind": "desvio",
+  "side": "direita",
+  "start_s": 6.5,
+  "end_s": 7.5
+ },
+ "SenseCV-09-10-2026-UNIFOR-ANDRE__28": {
+  "kind": "desvio",
+  "side": "direita",
+  "start_s": 6.5,
+  "end_s": 7.5
+ },
+ "SenseCV-09-10-2026-UNIFOR-ANDRE__29": {
+  "kind": "desvio",
+  "side": "direita",
+  "start_s": 6.033,
+  "end_s": 7.033
+ },
+ "SenseCV-09-10-2026-UNIFOR-ANDRE__30": {
+  "kind": "desvio",
+  "side": "direita",
+  "start_s": 3.967,
+  "end_s": 4.967
+ },
+ "SenseCV-09-10-2026-UNIFOR-ANDRE__31": {
+  "kind": "desvio",
+  "side": "esquerda",
+  "start_s": 2.6,
+  "end_s": 3.6
+ },
+ "SenseCV-09-10-2026-UNIFOR-ANDRE__32": {
+  "kind": "desvio",
+  "side": "esquerda",
+  "start_s": 5.633,
+  "end_s": 6.633
+ },
+ "SenseCV-09-10-2026-UNIFOR-ANDRE__33": {
+  "kind": "desvio",
+  "side": "esquerda",
+  "start_s": 3.533,
+  "end_s": 4.533
+ },
+ "SenseCV-09-10-2026-UNIFOR-ANDRE__34": {
+  "kind": "desvio",
+  "side": "esquerda",
+  "start_s": 5.658,
+  "end_s": 6.658
+ },
+ "SenseCV-09-10-2026-UNIFOR-ANDRE__35": {
+  "kind": "desvio",
+  "side": "esquerda",
+  "start_s": 5.6,
+  "end_s": 6.6
+ },
+ "SenseCV-09-10-2026-UNIFOR-ANDRE__36": {
+  "kind": "desvio",
+  "side": "direita",
+  "start_s": 5.7,
+  "end_s": 6.7
+ },
+ "SenseCV-09-10-2026-UNIFOR-ANDRE__37": {
+  "kind": "desvio",
+  "side": "direita",
+  "start_s": 6.567,
+  "end_s": 7.567
+ },
+ "SenseCV-09-10-2026-UNIFOR-ANDRE__38": {
+  "kind": "desvio",
+  "side": "direita",
+  "start_s": 6.6,
+  "end_s": 7.6
+ },
+ "SenseCV-09-10-2026-UNIFOR-ANDRE__39": {
+  "kind": "desvio",
+  "side": "direita",
+  "start_s": 6.067,
+  "end_s": 7.067
+ },
+ "SenseCV-09-10-2026-UNIFOR-ANDRE__40": {
+  "kind": "desvio",
+  "side": "direita",
+  "start_s": 5.7,
+  "end_s": 6.7
+ },
+ "SenseCV-09-10-2026-UNIFOR-ISAQUE__41": {
+  "kind": "desvio",
+  "side": "esquerda",
+  "start_s": 5.127,
+  "end_s": 6.127
+ },
+ "SenseCV-09-10-2026-UNIFOR-ISAQUE__42": {
+  "kind": "livre",
+  "side": null,
+  "start_s": 0.0,
+  "end_s": 9.424
+ },
+ "SenseCV-09-10-2026-UNIFOR-ISAQUE__43": {
+  "kind": "desvio",
+  "side": "direita",
+  "start_s": 4.362,
+  "end_s": 5.362
+ },
+ "SenseCV-09-10-2026-UNIFOR-ISAQUE__44": {
+  "kind": "desvio",
+  "side": "esquerda",
+  "start_s": 5.261,
+  "end_s": 6.261
+ },
+ "SenseCV-09-10-2026-UNIFOR-ISAQUE__45": {
+  "kind": "livre",
+  "side": null,
+  "start_s": 0.0,
+  "end_s": 11.146
+ },
+ "SenseCV-09-10-2026-UNIFOR-ISAQUE__46": {
+  "kind": "livre",
+  "side": null,
+  "start_s": 0.0,
+  "end_s": 11.313
+ },
+ "SenseCV-09-10-2026-UNIFOR-ISAQUE__47": {
+  "kind": "desvio",
+  "side": "esquerda",
+  "start_s": 5.427,
+  "end_s": 6.427
+ },
+ "SenseCV-09-10-2026-UNIFOR-ISAQUE__48": {
+  "kind": "livre",
+  "side": null,
+  "start_s": 0.0,
+  "end_s": 9.268
+ },
+ "SenseCV-09-10-2026-UNIFOR-ISAQUE__49": {
+  "kind": "livre",
+  "side": null,
+  "start_s": 0.0,
+  "end_s": 8.059
+ },
+ "SenseCV-09-10-2026-UNIFOR-ISAQUE__50": {
+  "kind": "desvio",
+  "side": "direita",
+  "start_s": 3.363,
+  "end_s": 4.363
+ },
+ "SenseCV-09-10-2026-UNIFOR-ISAQUE__51": {
+  "kind": "parada",
+  "side": null,
+  "start_s": 4.795,
+  "end_s": 5.795
+ },
+ "SenseCV-09-10-2026-UNIFOR-ISAQUE__52": {
+  "kind": "desvio",
+  "side": "direita",
+  "start_s": 6.636,
+  "end_s": 7.636
+ },
+ "SenseCV-09-10-2026-UNIFOR-ISAQUE__53": {
+  "kind": "livre",
+  "side": null,
+  "start_s": 0.0,
+  "end_s": 8.492
+ },
+ "SenseCV-09-10-2026-UNIFOR-ISAQUE__54": {
+  "kind": "desvio",
+  "side": "direita",
+  "start_s": 3.629,
+  "end_s": 4.629
+ },
+ "SenseCV-09-10-2026-UNIFOR-ISAQUE__55": {
+  "kind": "desvio",
+  "side": "direita",
+  "start_s": 3.995,
+  "end_s": 4.995
+ },
+ "SenseCV-09-10-2026-UNIFOR-ISAQUE__56": {
+  "kind": "livre",
+  "side": null,
+  "start_s": 0.0,
+  "end_s": 9.225
+ },
+ "SenseCV-09-10-2026-UNIFOR-ISAQUE__57": {
+  "kind": "desvio",
+  "side": "esquerda",
+  "start_s": 3.196,
+  "end_s": 4.196
+ },
+ "SenseCV-09-10-2026-UNIFOR-ISAQUE__58": {
+  "kind": "desvio",
+  "side": "direita",
+  "start_s": 4.262,
+  "end_s": 5.262
+ },
+ "SenseCV-09-10-2026-UNIFOR-ISAQUE__59": {
+  "kind": "desvio",
+  "side": "direita",
+  "start_s": 153.824,
+  "end_s": 154.824
+ },
+ "SenseCV-09-10-2026-UNIFOR-ISAQUE__60": {
+  "kind": "desvio",
+  "side": "direita",
+  "start_s": 3.463,
+  "end_s": 4.463
+ },
+ "SenseCV-09-10-2026-UNIFOR-ISAQUE__61": {
+  "kind": "parada",
+  "side": null,
+  "start_s": 2.663,
+  "end_s": 3.663
+ },
+ "SenseCV-09-10-2026-UNIFOR-ISAQUE__62": {
+  "kind": "parada",
+  "side": null,
+  "start_s": 2.397,
+  "end_s": 3.397
+ },
+ "SenseCV-09-10-2026-UNIFOR-ISAQUE__63": {
+  "kind": "desvio",
+  "side": "direita",
+  "start_s": 3.452,
+  "end_s": 4.452
+ },
+ "SenseCV-09-10-2026-UNIFOR-ISAQUE__64": {
+  "kind": "livre",
+  "side": null,
+  "start_s": 0.0,
+  "end_s": 11.532
+ },
+ "SenseCV-09-10-2026-UNIFOR-ISAQUE__65": {
+  "kind": "livre",
+  "side": null,
+  "start_s": 0.0,
+  "end_s": 8.792
+ },
+ "SenseCV-09-10-2026-UNIFOR-ISAQUE__66": {
+  "kind": "desvio",
+  "side": "direita",
+  "start_s": 3.662,
+  "end_s": 4.662
+ },
+ "SenseCV-09-10-2026-UNIFOR-ISAQUE__67": {
+  "kind": "desvio",
+  "side": "direita",
+  "start_s": 4.561,
+  "end_s": 5.561
+ },
+ "SenseCV-09-10-2026-UNIFOR-ISAQUE__68": {
+  "kind": "desvio",
+  "side": "esquerda",
+  "start_s": 3.929,
+  "end_s": 4.929
+ },
+ "SenseCV-09-10-2026-UNIFOR-ISAQUE__69": {
+  "kind": "desvio",
+  "side": "direita",
+  "start_s": 4.295,
+  "end_s": 5.295
+ },
+ "SenseCV-09-10-2026-UNIFOR-ISAQUE__70": {
+  "kind": "desvio",
+  "side": "esquerda",
+  "start_s": 3.063,
+  "end_s": 4.063
+ },
+ "SenseCV-09-12-2026-SUPERMERCADO__01": {
+  "kind": "livre",
+  "side": null,
+  "start_s": 0.0,
+  "end_s": 8.501
+ },
+ "SenseCV-09-12-2026-SUPERMERCADO__02": {
+  "kind": "livre",
+  "side": null,
+  "start_s": 0.0,
+  "end_s": 9.814
+ },
+ "SenseCV-09-12-2026-SUPERMERCADO__03": {
+  "kind": "livre",
+  "side": null,
+  "start_s": 0.0,
+  "end_s": 9.068
+ },
+ "SenseCV-09-12-2026-SUPERMERCADO__04": {
+  "kind": "livre",
+  "side": null,
+  "start_s": 0.0,
+  "end_s": 11.548
+ },
+ "SenseCV-09-12-2026-SUPERMERCADO__05": {
+  "kind": "livre",
+  "side": null,
+  "start_s": 0.0,
+  "end_s": 11.435
+ },
+ "SenseCV-09-12-2026-SUPERMERCADO__06": {
+  "kind": "livre",
+  "side": null,
+  "start_s": 0.0,
+  "end_s": 10.076
+ },
+ "SenseCV-09-12-2026-SUPERMERCADO__07": {
+  "kind": "livre",
+  "side": null,
+  "start_s": 0.0,
+  "end_s": 9.482
+ },
+ "SenseCV-09-12-2026-SUPERMERCADO__08": {
+  "kind": "livre",
+  "side": null,
+  "start_s": 0.0,
+  "end_s": 10.168
+ },
+ "SenseCV-09-12-2026-SUPERMERCADO__09": {
+  "kind": "livre",
+  "side": null,
+  "start_s": 0.0,
+  "end_s": 11.101
+ },
+ "SenseCV-09-12-2026-SUPERMERCADO__10": {
+  "kind": "livre",
+  "side": null,
+  "start_s": 0.0,
+  "end_s": 11.768
+ },
+ "SenseCV-09-12-2026-SUPERMERCADO__11": {
+  "kind": "parada",
+  "side": null,
+  "start_s": 6.301,
+  "end_s": 7.301
+ },
+ "SenseCV-09-12-2026-SUPERMERCADO__12": {
+  "kind": "parada",
+  "side": null,
+  "start_s": 7.543,
+  "end_s": 8.543
+ },
+ "SenseCV-09-12-2026-SUPERMERCADO__13": {
+  "kind": "parada",
+  "side": null,
+  "start_s": 5.834,
+  "end_s": 6.834
+ },
+ "SenseCV-09-12-2026-SUPERMERCADO__14": {
+  "kind": "parada",
+  "side": null,
+  "start_s": 6.301,
+  "end_s": 7.301
+ },
+ "SenseCV-09-12-2026-SUPERMERCADO__15": {
+  "kind": "parada",
+  "side": null,
+  "start_s": 4.901,
+  "end_s": 5.901
+ },
+ "SenseCV-09-12-2026-SUPERMERCADO__16": {
+  "kind": "parada",
+  "side": null,
+  "start_s": 7.001,
+  "end_s": 8.001
+ },
+ "SenseCV-09-12-2026-SUPERMERCADO__17": {
+  "kind": "parada",
+  "side": null,
+  "start_s": 4.434,
+  "end_s": 5.434
+ },
+ "SenseCV-09-12-2026-SUPERMERCADO__18": {
+  "kind": "parada",
+  "side": null,
+  "start_s": 6.068,
+  "end_s": 7.068
+ },
+ "SenseCV-09-12-2026-SUPERMERCADO__19": {
+  "kind": "parada",
+  "side": null,
+  "start_s": 9.535,
+  "end_s": 10.535
+ },
+ "SenseCV-09-12-2026-SUPERMERCADO__20": {
+  "kind": "parada",
+  "side": null,
+  "start_s": 9.268,
+  "end_s": 10.268
+ },
+ "SenseCV-09-12-2026-SUPERMERCADO__21": {
+  "kind": "desvio",
+  "side": "direita",
+  "start_s": 6.634,
+  "end_s": 7.634
+ },
+ "SenseCV-09-12-2026-SUPERMERCADO__22": {
+  "kind": "desvio",
+  "side": "direita",
+  "start_s": 6.709,
+  "end_s": 7.709
+ },
+ "SenseCV-09-12-2026-SUPERMERCADO__23": {
+  "kind": "desvio",
+  "side": "direita",
+  "start_s": 3.167,
+  "end_s": 4.167
+ },
+ "SenseCV-09-12-2026-SUPERMERCADO__24": {
+  "kind": "desvio",
+  "side": "direita",
+  "start_s": 6.576,
+  "end_s": 7.576
+ },
+ "SenseCV-09-12-2026-SUPERMERCADO__25": {
+  "kind": "desvio",
+  "side": "direita",
+  "start_s": 6.343,
+  "end_s": 7.343
+ },
+ "SenseCV-09-12-2026-SUPERMERCADO__26": {
+  "kind": "desvio",
+  "side": "esquerda",
+  "start_s": 6.168,
+  "end_s": 7.168
+ },
+ "SenseCV-09-12-2026-SUPERMERCADO__27": {
+  "kind": "desvio",
+  "side": "esquerda",
+  "start_s": 6.601,
+  "end_s": 7.601
+ },
+ "SenseCV-09-12-2026-SUPERMERCADO__28": {
+  "kind": "desvio",
+  "side": "esquerda",
+  "start_s": 6.176,
+  "end_s": 7.176
+ },
+ "SenseCV-09-12-2026-SUPERMERCADO__29": {
+  "kind": "desvio",
+  "side": "esquerda",
+  "start_s": 6.801,
+  "end_s": 7.801
+ },
+ "SenseCV-09-12-2026-SUPERMERCADO__30": {
+  "kind": "desvio",
+  "side": "esquerda",
+  "start_s": 6.568,
+  "end_s": 7.568
+ },
+ "SenseCV-09-12-2026-SUPERMERCADO__31": {
+  "kind": "desvio",
+  "side": "direita",
+  "start_s": 5.437,
+  "end_s": 6.437
+ },
+ "SenseCV-09-12-2026-SUPERMERCADO__32": {
+  "kind": "desvio",
+  "side": "esquerda",
+  "start_s": 6.101,
+  "end_s": 7.101
+ },
+ "SenseCV-09-12-2026-SUPERMERCADO__33": {
+  "kind": "desvio",
+  "side": "esquerda",
+  "start_s": 6.043,
+  "end_s": 7.043
+ },
+ "SenseCV-09-12-2026-SUPERMERCADO__34": {
+  "kind": "desvio",
+  "side": "direita",
+  "start_s": 5.434,
+  "end_s": 6.434
+ },
+ "SenseCV-09-12-2026-SUPERMERCADO__35": {
+  "kind": "desvio",
+  "side": "esquerda",
+  "start_s": 6.801,
+  "end_s": 7.801
+ },
+ "SenseCV-09-12-2026-SUPERMERCADO__36": {
+  "kind": "desvio",
+  "side": "direita",
+  "start_s": 6.843,
+  "end_s": 7.843
+ },
+ "SenseCV-09-12-2026-SUPERMERCADO__37": {
+  "kind": "desvio",
+  "side": "direita",
+  "start_s": 9.577,
+  "end_s": 10.577
+ },
+ "SenseCV-09-12-2026-SUPERMERCADO__38": {
+  "kind": "desvio",
+  "side": "direita",
+  "start_s": 7.168,
+  "end_s": 8.168
+ },
+ "SenseCV-09-12-2026-SUPERMERCADO__39": {
+  "kind": "desvio",
+  "side": "esquerda",
+  "start_s": 7.334,
+  "end_s": 8.334
+ },
+ "SenseCV-09-12-2026-SUPERMERCADO__40": {
+  "kind": "desvio",
+  "side": "direita",
+  "start_s": 7.168,
+  "end_s": 8.168
+ },
+ "SenseCV-09-12-2026-SUPERMERCADO__41": {
+  "kind": "desvio",
+  "side": "esquerda",
+  "start_s": 5.734,
+  "end_s": 6.734
+ },
+ "SenseCV-09-12-2026-SUPERMERCADO__42": {
+  "kind": "desvio",
+  "side": "esquerda",
+  "start_s": 6.568,
+  "end_s": 7.568
+ },
+ "SenseCV-09-12-2026-SUPERMERCADO__43": {
+  "kind": "desvio",
+  "side": "esquerda",
+  "start_s": 8.801,
+  "end_s": 9.801
  }
 }
