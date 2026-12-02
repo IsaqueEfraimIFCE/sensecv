@@ -10,9 +10,10 @@ crop-form chips (Desvio/Parada, Esquerda/Direita, obstacle position).
 Each annotator's work is stored separately and can be resumed at any time. The
 interface is in Portuguese.
 
-**Deviation clips first, automatic cuts as a starting point.** The list shows
-only clips whose original-dataset automatic cut is a `desvio` (344 of 1045);
-"todos os clipes" in the list header reveals the rest (choice kept per browser).
+**Every clip, automatic cuts as a starting point.** The list shows all 1045
+clips, with or without an automatic cut; "somente clipes com desvio" in the list
+header narrows it to the clips whose original-dataset automatic cut is a
+`desvio` (344 of 1045; choice kept per browser, key `filtro_clipes_v2`).
 The cut comes from the viewer's manifest export
 (`data/derived/manifest_exports/Todos_cortes_auto_trim/deviation/sources.csv`:
 manifest event type + direction, `suggest_deviation_cut` window) and is bundled
