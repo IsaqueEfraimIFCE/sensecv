@@ -67,7 +67,7 @@ def test_list_shows_full_clips_only(client):
     assert [c["clip_id"] for c in clips] == [
         CLIP, "SenseCV-01-01-2026-EXEMPLO__08", "SenseCV-02-01-2026-OUTRO__01"]
     assert clips[0] == {"clip_id": CLIP, "location": "SenseCV-01-01-2026-EXEMPLO",
-                        "recording": "07", "duration_s": 1.2, "auto": None,
+                        "recording": "07", "duration_s": 1.2, "auto": None, "manifest_side": None,
                         "status": "pendente", "events": 0, "verdict": None}
 
 
@@ -220,3 +220,15 @@ def test_auto_cuts_reach_the_list_and_the_clip(tmp_path, dataset):
     data = client.get(f"/api/clips/{CLIP}", headers=as_(ANA)).get_json()
     assert data["auto"] == CUT
     assert data["annotation"]["events"] == []  # a suggestion is never saved as an event
+
+
+def test_sheet_deviation_side_reaches_the_list_and_the_clip(tmp_path, dataset):
+    index = IndexDb(tmp_path / "index.sqlite")
+    build_local_index(dataset, index)
+    other = "SenseCV-02-01-2026-OUTRO__01"
+    client = create_app(index=index, store=LocalDirStore(tmp_path / "ann"), tokens={ANA: "ana"},
+                        deviations={other: "direita"}).test_client()
+    clips = client.get("/api/clips", headers=as_(ANA)).get_json()["clips"]
+    assert {c["clip_id"]: c["manifest_side"] for c in clips} == {
+        CLIP: None, "SenseCV-01-01-2026-EXEMPLO__08": None, other: "direita"}
+    assert client.get(f"/api/clips/{other}", headers=as_(ANA)).get_json()["manifest_side"] == "direita"

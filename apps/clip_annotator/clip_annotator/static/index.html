@@ -448,7 +448,15 @@ function setClipFilter(value) {
   applyFilter();
   renderList();
 }
-const isDeviation = (c) => !!(c.auto && c.auto.kind === "desvio");
+/** Desvio segundo a planilha da coleta (manifest_side) ou o corte automático. */
+const isDeviation = (c) => !!(c.manifest_side || (c.auto && c.auto.kind === "desvio"));
+/** Coluna "Corte automático" da lista; sem corte de desvio, mostra o desvio da planilha. */
+function listAutoText(c) {
+  const sheet = c.manifest_side ? `Desvio à ${SIDE_NAMES[c.manifest_side]} (planilha)` : "";
+  if (!c.auto) return sheet || "–";
+  if (c.auto.kind === "desvio" || !sheet) return autoText(c.auto);
+  return `${autoText(c.auto)} · ${sheet}`;
+}
 /** ``state.clips`` é o que se navega (lista, contador, anterior/próximo, Enter):
  *  todos os clipes, a não ser que "somente clipes com desvio" esteja escolhido. */
 function applyFilter() {
@@ -503,7 +511,7 @@ function renderList() {
     cell(tr, c.location);
     cell(tr, c.recording);
     cell(tr, fmtDur(c.duration_s));
-    cell(tr, autoText(c.auto));
+    cell(tr, listAutoText(c));
     cell(tr, statusChip(c.status));
     cell(tr, resultText(c));
     tr.addEventListener("click", () => openClip(c.clip_id));

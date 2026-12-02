@@ -12,8 +12,20 @@ interface is in Portuguese.
 
 **Every clip, automatic cuts as a starting point.** The list shows all 1045
 clips, with or without an automatic cut; "somente clipes com desvio" in the list
-header narrows it to the clips whose original-dataset automatic cut is a
-`desvio` (344 of 1045; choice kept per browser, key `filtro_clipes_v2`).
+header narrows it to the deviation clips (531 of 1045; choice kept per
+browser, key `filtro_clipes_v2`). A clip is a deviation when its collection's
+Coleta sheet says `PARA ESQUERDA` / `PARA DIREITA` (bundled as
+`clip_annotator/data/manifest_deviations.json`, served as `manifest_side`) or
+its automatic cut is a `desvio`. The sheets cover all 23 collections; the
+automatic cuts only the June-July ones. Rebuild after editing a sheet (export
+each `Coleta-*` sheet as CSV into one folder):
+
+```
+python -m clip_annotator.manifest --sheets <csv folder> --index index.sqlite
+```
+
+UNIFOR-ISAQUE's sheet numbers rows 1-30 while its folders are 41-70, so rows
+are matched by order; 28 of its 30 rows are still blank (sheet "PENDENTE").
 The cut comes from the viewer's manifest export
 (`data/derived/manifest_exports/Todos_cortes_auto_trim/deviation/sources.csv`:
 manifest event type + direction, `suggest_deviation_cut` window) and is bundled

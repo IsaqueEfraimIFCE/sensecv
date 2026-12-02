@@ -11,7 +11,7 @@ import tempfile
 from pathlib import Path
 from typing import Mapping
 
-from . import auto_cuts
+from . import auto_cuts, manifest
 from .app import create_app
 from .drive_store import DriveEventStore
 from .events import is_safe_id
@@ -63,6 +63,11 @@ def _auto_cuts(env: Mapping) -> dict:
     return auto_cuts.load(env.get("AUTO_CUTS_JSON") or auto_cuts.DEFAULT_PATH)
 
 
+def _deviations(env: Mapping) -> dict:
+    """Deviation sides from the Coleta sheets (``MANIFEST_DEVIATIONS_JSON`` overrides the path)."""
+    return manifest.load(env.get("MANIFEST_DEVIATIONS_JSON") or manifest.DEFAULT_PATH)
+
+
 def _build_volume_app(env: Mapping, tokens: dict):
     """Everything on the server's data volume: ``index.sqlite``, ``videos/`` (a
     ``publish --bundle`` copied over) and ``annotations/``. No Google account
@@ -80,6 +85,7 @@ def _build_volume_app(env: Mapping, tokens: dict):
         secure_cookies=True,
         client_ip_header=env.get("CLIENT_IP_HEADER", "Fly-Client-IP"),
         auto_cuts=_auto_cuts(env),
+        deviations=_deviations(env),
     )
 
 
@@ -110,6 +116,7 @@ def build_app(env: Mapping, drive=None):
         secure_cookies=True,
         client_ip_header=env.get("CLIENT_IP_HEADER", "Fly-Client-IP"),
         auto_cuts=_auto_cuts(env),
+        deviations=_deviations(env),
     )
 
 
